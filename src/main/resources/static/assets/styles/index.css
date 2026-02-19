@@ -1,0 +1,17 @@
+@import "index/header.css";
+@import "index/main.css";
+@import "index/about.css";
+@import "index/skills.css";
+@import "index/archive.css";
+@import "index/projects.css";
+@import "index/modal.css";
+
+
+
+body {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: relative;
+}

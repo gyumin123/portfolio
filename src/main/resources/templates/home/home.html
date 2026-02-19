@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>랜딩페이지</title>
+    <link rel="stylesheet" href="/assets/styles/index.css">
+    <link rel="stylesheet" href="/assets/styles/common.css">
+    <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Nanum+Gothic&family=Story+Script&display=swap" rel="stylesheet">
+    <link href="/assets/images/favicon.png" rel="icon">
+    <script src="https://cdn.jsdelivr.net/npm/animejs/dist/bundles/anime.umd.min.js"></script>
+    <script defer src="/assets/scripts/header.js"></script>
+    <script defer src="/assets/scripts/main.js"></script>
+    <script defer src="/assets/scripts/intersection.js"></script>
+    <script defer src="/assets/scripts/imgModal.js"></script>
+    <script defer src="/assets/scripts/readModal.js"></script>
+</head>
+<body>
+<header id="header">
+    <button class="home" type="button">Park Gyumin</button>
+    <nav class="nav">
+        <button class="menu about">About me</button>
+        <button class="menu skills">Skills</button>
+        <button class="menu archive">Archiving</button>
+        <button class="menu project">Projects</button>
+    </nav>
+</header>
+<header id="mobile-header">
+    <div class="mobile-header-content">
+        <span class="mobile-home">Park Gyumin</span>
+        <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav-menu">
+            <img src="/assets/images/hamburger.svg" alt="모바일헤더 드롭다운" class="image" draggable="false"> </button>
+    </div>
+
+    <nav id="mobile-nav-menu" class="mobile-nav" aria-hidden="true">
+        <ul>
+            <li class="about">About me</li>
+            <li class="skills">Skills</li>
+            <li class="archive">Archiving</li>
+            <li class="projects">Projects</li>
+        </ul>
+    </nav>
+</header>
+<main id="main" >
+    <img src= "/assets/images/back.jpg" class="image" alt="메인이미지" draggable="false" >
+    <!--<video class="video" autoplay loop muted playsinline>
+        <source src="./images/video.mp4" type="video/mp4">
+    </video >-->
+    <h1 class="title">
+        -박규민-
+        <br>
+        백엔드 개발자 포트폴리오
+    </h1>
+    <hr class="Masthead_divider__n46XD">
+    <div id="subtitle">
+    <span class="words">
+        안녕하세요
+        <br>
+        본질에 집중하는 개발자
+        <br>
+        박규민 입니다.</span>
+
+    </div>
+    <button id="more" class="more">
+        더 알아보기 ↓
+    </button>
+</main>
+<section id="about">
+    <div class="content">
+        <div class="caption">
+            <button id="section-about">
+                <img src="/assets/images/black-link.webp" alt="사슬" class="title-image" draggable="false">
+            </button>
+            <div class="title">ABOUT ME</div>
+        </div>
+        <div class="grid" id="aaa">
+            <div class="field">
+                <img class="about-image" src="/assets/images/name.svg" alt="이름" draggable="false">
+                <div class="about-text">
+                    <span class="title">이름</span>
+                    <span class="subtitle">박규민</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/birth.svg" alt="생년월일" draggable="false">
+                <div class="about-text">
+                    <span class="title">생년월일</span>
+                    <span class="subtitle">01.03.19</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/location.svg" alt="생년월일" draggable="false">
+                <div class="about-text">
+                    <span class="title">위치</span>
+                    <span class="subtitle">대구광역시 달성군</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/phone.svg" alt="생년월일" draggable="false">
+                <div class="about-text">
+                    <span class="title">연락처</span>
+                    <span class="subtitle">010-8006-8384</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/email.svg" alt="생년월일" draggable="false">
+                <div class="about-text">
+                    <span class="title">이메일</span>
+                    <span class="subtitle">gyumin8384@gmail.com</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/email.svg" alt="생년월일" draggable="false">
+                <div class="about-text">
+                    <span class="title">학력</span>
+                    <span class="subtitle">영남대학교(컴퓨터공학)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+<section id="skills" >
+    <div class="content">
+        <div class="caption">
+            <button id="section-skills">
+                <img src="/assets/images/black-link.webp" alt="사슬" class="title-image" draggable="false">
+            </button>
+            <div class="title">SKILLS</div>
+        </div>
+        <div class="skill-sets">
+            <div class="skill-set">
+                <div class="skill-name"><img src="/assets/images/language-icon.svg" alt="아이콘" class="image"> Language</div>
+                <ul class="list">
+                    <li class="item" style="background-color:#2f74c0;color:#ffffff">TypeScript</li>
+                    <li class="item" style="background-color:#efd81d;color:#000000">JavaScript</li>
+                    <li class="item" style="background-color:#d13d35;color:#ffffff">Java</li>
+                    <li class="item" style="background-color:#3d75a4;color:#ffffff">Python</li>
+                </ul>
+            </div>
+            <div class="skill-set">
+                <div class="skill-name"><img src="/assets/images/frontend-icon.svg" alt="아이콘" class="image"> Frontend</div>
+                <ul class="list">
+                    <li class="item" style="background-color:#c43bad;color:#ffffff">Html:5</li>
+                    <li class="item" style="background-color:#38bdf8;color:#ffffff">CSS:3</li>
+                    <li class="item" style="background-color:#ce6b9c;color:#ffffff">Scss</li>
+                    <li class="item" style="background-color:#efd81d;color:#000000">JavaScript</li>
+                    <li class="item" style="background-color:#000000;color:#ffffff">Next.js / React</li>
+                    <li class="item" style="background-color:#ff4260;color:#ffffff">React-Query</li>
+                    <li class="item" style="background-color:#0f1931;color:#ffffff">React-Hook-Form</li>
+                    <li class="item" style="background-color:#8869ee;color:#ffffff">Vite</li>
+                </ul>
+            </div>
+            <div class="skill-set">
+                <div class="skill-name"><img src="/assets/images/backend-icon.svg" alt="아이콘" class="image"> Backend</div>
+                <ul class="list">
+                    <li class="item" style="background-color:#30a26e;color:#ffffff">MySQL</li>
+                    <li class="item" style="background-color:#113527;color:#ffffff">MariaDB</li>
+                    <li class="item" style="background-color:#30a26e;color:#ffffff">Spring</li>
+                    <li class="item" style="background-color:#82b355;color:#ffffff">Spring (Boot)</li>
+                    <li class="item" style="background-color:#ffcd34;color:#000000">NodeJS</li>
+                </ul>
+            </div>
+            <div class="skill-set">
+                <div class="skill-name"><img src="/assets/images/dev-icon.svg" alt="아이콘" class="image"> DevOps</div>
+                <ul class="list">
+                    <li class="item" style="background-color:#2468ee;color:#ffffff">Docker</li>
+                    <li class="item" style="background-color:#000000;color:#ffffff">Vercel</li>
+                    <li class="item" style="background-color:#db4e3f;color:#ffffff">Redis</li>
+                    <li class="item" style="background-color:#486edf;color:#ffffff">Kubernetes</li>
+                    <li class="item" style="background-color:#f79b26;color:#ffffff">AWS (ECS, EB)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="archive">
+    <div class="content">
+        <div class="caption">
+            <button id="section-archive">
+                <img src="/assets/images/black-link.webp" alt="사슬" class="title-image" draggable="false">
+            </button>
+            <div class="title">ARCHIVING</div>
+        </div>
+        <div class="box-container">
+            <div class="box">
+                <a href="https://github.com/gyumin123" target="_blank">
+                    <img src="/assets/images/github.png" alt="" draggable="false" class="image">
+                    <span id="link">github.com/gyumin123</span>
+                    <span>소스코드 저장소</span>
+                </a>
+            </div>
+            <div class="box">
+                <a href="https://velog.io/@krumin/posts" target="_blank">
+                    <img src="/assets/images/blog.png" alt="" draggable="false" class="image">
+                    <span id="link2">velog.io/@krumin</span>
+                    <span>공부 및 지식 공유 목적의 블로그</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="projects">
+    <div class="content">
+        <div class="caption">
+            <button id="section-projects">
+                <img src="/assets/images/black-link.webp" alt="사슬" class="title-image" draggable="false">
+            </button>
+            <div class="title">PROJECTS</div>
+        </div>
+        <div class="box-contents">
+            <div class="box lunch">
+                <span class="title">What do I eat FOR LUNCH</span>
+                <div class="date">2025.11.21 - 2025.11.26 (4人 팀 프로젝트)</div>
+                <div class="project-title">점메추 웹사이트</div>
+                <ul class="ul-list">
+                    <li >공공데이터 api + 카카오지도 api 사용 +로컬스토리지 활용</li>
+                    <li>점심메뉴를 고민하다가 고안해낸 아이디어</li>
+                    <li>내 주변 식당, 주차장, 식품 칼로리 조회 및 일기 작성가능</li>
+                </ul>
+                <div class="address"><a href="https://whatdoieatforlunch.vercel.app/" target="_blank">https://whatdoieatforlunch.vercel.app/</a></div>
+                <div class="skills">HTML, CSS, JS</div>
+                <div class="buttons">
+                    <button class="readMe lunch"><img class="img" src="/assets/images/readme.svg" alt="">README</button>
+                    <button class="imageLoad"><img class="img" src="/assets/images/images.svg" alt="">이미지</button>
+                </div>
+            </div>
+            <div class="box programmers">
+                <span class="title">Programmers UI/UX clone</span>
+                <div class="date">2025.12.8 - 2025.12.09 (1人 프로젝트)</div>
+                <div class="project-title">프로그래머스</div>
+                <ul class="ul-list">
+                    <li>React+Vite를 활용하여 빠른 개발 환경 구축과 HMR 등의 모던 빌드 도구 이점을 체감함.</li>
+                    <li>CSS Modules를 사용하여 스타일 충돌을 방지하고, 컴포넌트별 스타일 캡슐화를 구현함.</li>
+                    <li>기본 Hooks(useState, useEffect)를 활용하여 클론 UI 내부의 간단한 상태 관리 및 생명주기를 제어해 봄.</li>
+                </ul>
+                <div class="address"><a href="https://programmers-react-ui-ux.vercel.app/" target="_blank">https://programmers-react-ui-ux.vercel.app/</a></div>
+                <div class="skills">React+Vite, css</div>
+                <div class="buttons">
+                    <button class="readMe"><img class="img" src="/assets/images/readme.svg" alt="">README</button>
+                    <button class="imageLoad"><img class="img" src="/assets/images/images.svg" alt="">이미지</button>
+                </div>
+            </div>
+            <div class="box Road">
+                <span class="title">Road Pass Order : CORS</span>
+                <div class="date">2026.1.3 ~ 2026.2.9 (3人 프로젝트)</div>
+                <div class="project-title">CORS : connecting style to roadshop</div>
+                <ul class="ul-list">
+                    <li>별도의 프론트엔드 프레임워크 없이 <strong>Spring Boot</strong>와 <strong>Thymeleaf</strong> 엔진만을 활용하여, MVC 패턴 기반의 <strong>SSR(Server-Side Rendering)</strong> 웹 서비스 전체 프로세스 구축</li>
+                    <li>자사몰 구축 인프라가 부족한 <strong>소규모 로드샵</strong>을 타겟으로, 오프라인 매장의 상품을 온라인으로 연결하여 판로를 확장하는 중개 플랫폼 개발</li>
+                    <li>단순 카테고리 나열이 아닌, 사용자 활동 데이터를 분석하는 <strong>스타일 매칭 알고리즘과 AI</strong>를 도입하여 개인화된 상품 큐레이션 기능 구현</li>
+                    <li>Naver & Kakao API</strong>(소셜 로그인/지도) 및 <strong>Toss Payments API</strong>를 연동하여 실제 서비스 수준의 인증 및 결제 프로세스 완성</li>
+                    <li>"총 4만 라인 규모의 코드를 작성하여, 단순한 CRUD를 넘어 예약, 결제, 통계, 매칭 알고리즘 등 복합적인 비즈니스 로직을 포함한 풀스택 서비스를 구축"</li>
+                </ul>
+                <div class="address"><a href="https://cors.gmpark.dev" target="_blank">https://cors.gmpark.dev</a></div>
+                <div class="skills" style="width: 15rem">Spring, Thymeleaf, MariaDB</div>
+                <div class="buttons">
+                    <button class="readMe"><img class="img" src="/assets/images/readme.svg" alt="">README</button>
+                    <button class="imageLoad"><img class="img" src="/assets/images/images.svg" alt="">이미지</button>
+                </div>
+            </div>
+            <div class="box">
+                    <span class="title">react-bulk-form</span>
+                    <div class="date">2026.01 (1人 개인 프로젝트)</div>
+                    <div class="project-title">포트폴리오 웹사이트</div>
+                    <ul class="ul-list">
+                        <li >Spring Boot와 Thymeleaf를 활용하여 백엔드 아키텍처 및 서버 사이드 렌더링(SSR) 환경 구축</li>
+                        <li>외부 UI 라이브러리(Bootstrap 등)에 의존하지 않고 순수 HTML5, CSS3, Vanilla JS만을 활용하여 웹 표준에 맞는 반응형 웹 디자인 및 동적 UI 구현</li>
+                        <li>리눅스(Ubuntu) 환경에서 Nginx 리버스 프록시 및 백그라운드 서비스(systemd)를 설정하여 실제 웹 서비스 배포 및 서버 운영 사이클 경험</li>
+                        <li>개발자 역량 어필을 위한 개인 포트폴리오 웹사이트 기획 및 개발</li>
+                    </ul>
+                    <div class="address"><a href="https://www.gmpark.dev/" target="_blank">https://www.gmpark.dev</a></div>
+                    <div class="skills">HTML,CSS,JS</div>
+                    <div class="buttons">
+                        <button class="readMe"><img class="img" src="/assets/images/readme.svg" alt="">README</button>
+                        <!--<button class="imageLoad"><img class="img" src="/assets/images/images.svg" alt="">이미지</button>-->
+                    </div>
+                </div>
+            <!--<div class="box">
+                    <span class="title">react-bulk-form</span>
+                    <div class="date">2025.11</div>
+                    <div class="project-title">프로젝트 이름</div>
+                    <ul class="ul-list">
+                        <li >상세1</li>
+                        <li>상세2</li>
+                        <li>상세3</li>
+                    </ul>
+                    <div class="address"><a href="https://www.npmjs.com/package/react-bulk-form" target="_blank">https://www.npmjs.com/package/react-bulk-form</a></div>
+                    <div class="skills">TypeScript, React</div>
+                    <div class="buttons">
+                        <button class="readMe"><img class="img" src="./images/readme.svg" alt="" draggable="false">README</button>
+                        <button class="imageLoad"><img class="img" src="./images/images.svg" alt="" draggable="false">이미지</button>
+                    </div>
+                </div>-->
+            </div>
+    </div>
+</section>
+<!--리드미 모달은 전부 동적으로 생성함 -->
+<div id="imgModal" >
+    <div class="modal-content">
+        <span class="close" id="closeBtn"></span>
+        <div class="slider-controls">
+            <span class="prev" id="prevBtn"><img src="/assets/images/prev.svg" alt="" draggable="false"></span>
+            <span class="next" id="nextBtn"><img src="/assets/images/next.svg" alt="" draggable="false"></span>
+        </div>
+    </div>
+</div>
+<footer style="padding: 3rem 0;background-color: #222;font-size: 1.2rem;color: #f5f5f5;text-align: center; width: 100%;">
+    © 2026. Park Gyu Min. All rights reserved.
+</footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+#skills {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    background: #f9c51d;;
+}
+#skills > .content {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+#skills > .content > .caption {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    height: 4rem;
+    margin-bottom: 4rem;
+}
+#skills > .content > .caption > .title{
+    font-size: 3rem;
+    font-family: "Black Han Sans", sans-serif;
+    color: #000000;
+    line-height: 4rem;
+
+}
+#skills > .content > .caption > .title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background: #000000 ;
+    margin-top: 0.5rem;
+}
+#skills > .content > .caption >#section-skills>.title-image {
+    filter: contrast(25%); /* 200%는 원본보다 2배 밝게 만듭니다. */
+    width: 2.5rem;
+    height: 2.5rem;
+    align-self: center;
+}
+#skills > .content > .caption >#section-skills>.title-image:hover {
+    filter: contrast(1);
+}
+#skills > .content >.skill-sets {
+    background: hsla(0, 0%, 100%, .8);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 2.5rem;
+    gap: 3rem;
+    border-radius: 0.45rem;
+    box-shadow: 0 4px 20px rgba(62, 39, 35, 0.15);
+}
+#skills > .content >.skill-sets >.skill-set {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+#skills > .content >.skill-sets > .skill-set >.skill-name {
+    display: flex;
+    align-items: center;
+    gap:1rem;
+    flex-direction: row;
+    font-weight: 900;
+    font-size: 1.2rem;
+}
+#skills > .content >.skill-sets > .skill-set >.skill-name >.image {
+    width: 2rem;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    object-position: center;
+
+}
+#skills > .content >.skill-sets >.skill-set >.list {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+
+}
+#skills > .content >.skill-sets >.skill-set >.list >.item {
+    display: flex;
+    align-items: center;
+    border-radius: 0.6rem;
+    padding: 0.5rem;
+    font-weight: 500;
+}
+#skills {
+    /* height: 100vh; 제거. 콘텐츠에 따라 높이 자동 조절 */
+    min-height: 100vh;
+    padding: 5rem 0; /* 상하 패딩 추가 */
+}
+
+#skills > .content {
+    width: 90%; /* 작은 화면에서 좌우 여백 확보 */
+}
+
+
+/* 1. 태블릿 (Tablet, 768px ~ 1024px) */
+@media (max-width: 1024px) {
+    /* 캡션/제목 부분 */
+    #skills > .content > .caption {
+        margin-bottom: 3rem;
+        height: 3.5rem;
+    }
+    #skills > .content > .caption > .title{
+        font-size: 2.5rem;
+        line-height: 3.5rem;
+    }
+
+    /* 스킬 항목 전체 컨테이너 */
+    #skills > .content >.skill-sets {
+        padding: 2rem;
+        gap: 2.5rem;
+    }
+
+    /* 스킬 이름과 목록 사이의 간격 조정 */
+    #skills > .content >.skill-sets >.skill-set {
+        gap: 1.5rem;
+    }
+
+    /* 스킬 이름 글꼴 크기 축소 */
+    #skills > .content >.skill-sets > .skill-set >.skill-name {
+        font-size: 0.8rem;
+    }
+
+    /* 스킬 목록 항목 패딩 축소 */
+    #skills > .content >.skill-sets >.skill-set >.list >.item {
+        padding: 0.4rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* 2. 모바일 (Mobile, ~ 767px) */
+@media (max-width: 767px) {
+    #skills {
+        padding: 3rem 0;
+    }
+
+    #skills > .content {
+        width: 95%;
+    }
+
+    /* 캡션/제목 부분 */
+    #skills > .content > .caption {
+        margin-bottom: 2rem;
+        height: 3rem;
+    }
+    #skills > .content > .caption > .title{
+        font-size: 2rem;
+        line-height: 3rem;
+    }
+    #skills > .content > .caption >#section-skills>.title-image {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    /* 스킬 항목 전체 컨테이너 */
+    #skills > .content >.skill-sets {
+        padding: 1.5rem;
+        gap: 2rem;
+    }
+
+    /* ⭐ 핵심 변경: 스킬 이름과 목록을 세로로 배치 (Stacking) ⭐ */
+    #skills > .content >.skill-sets >.skill-set {
+        flex-direction: column;
+        gap: 0.8rem; /* 세로 간격 축소 */
+    }
+
+    /* 스킬 이름 요소 */
+    #skills > .content >.skill-sets > .skill-set >.skill-name {
+        font-size: 1rem;
+        justify-content: flex-start; /* 왼쪽 정렬 유지 */
+    }
+    #skills > .content >.skill-sets > .skill-set >.skill-name >.image {
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+
+    /* 스킬 목록 요소 */
+    #skills > .content >.skill-sets >.skill-set >.list {
+        /* 가로로 나열되지만, 화면을 벗어나면 다음 줄로 이동하도록 허용 */
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+
+    /* 스킬 목록 항목 */
+    #skills > .content >.skill-sets >.skill-set >.list >.item {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.85rem;
+    }
+}

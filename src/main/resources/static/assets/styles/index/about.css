@@ -1,0 +1,191 @@
+#about {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+#about > .content {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#about > .content  >.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    width: 100%;
+    gap: 2rem;
+
+}
+#about > .content > .caption {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    height: 4rem;
+    margin-bottom: 4rem;
+}
+#about > .content > .caption > .title{
+    font-size: 3rem;
+    font-family: "Black Han Sans", sans-serif;
+    color: #000000;
+    line-height: 4rem;
+
+}
+#about > .content > .caption > .title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background: #a9a9a9 ;
+    margin-top: 0.5rem;
+}
+#about > .content > .caption >#section-about>.title-image {
+    filter: contrast(25%); /* 200%는 원본보다 2배 밝게 만듭니다. */
+    width: 2.5rem;
+    height: 2.5rem;
+    align-self: center;
+}
+#about > .content > .caption >#section-about>.title-image:hover {
+    filter: contrast(1);
+}
+#about > .content > .grid > .field{
+    display: flex;
+    width: 100%;
+    flex-shrink: 0;
+    gap: 2rem;
+    padding-left: 12rem;
+
+}
+#about > .content > .grid > .field > .about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+}
+#about > .content > .grid > .field >.about-image {
+    width: 2.4rem;
+    height: 2.4rem;
+    filter: contrast(65%);
+    align-self: center;
+}
+#about > .content > .grid > .field > .about-text >.title {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+#about > .content > .grid > .field > .about-text >.subtitle {
+    color: #474747;
+}
+#about {
+    /* height: 100vh; 제거 */
+    min-height: 100vh; /* 최소 높이를 100vh로 유지하여 화면 가득 차 보이게 함 */
+    padding: 5rem 0; /* 상하 패딩 추가 (콘텐츠가 꽉 찼을 때 대비) */
+}
+
+#about > .content {
+    width: 90%; /* 작은 화면에서 좌우 여백 확보 */
+    padding: 0;
+}
+@media (max-width: 1600px) {
+    /* 캡션/제목 부분 */
+    #about > .content > .caption {
+        margin-bottom: 3rem;
+        height: 3.5rem;
+    }
+    #about > .content > .caption > .title{
+        font-size: 2.5rem;
+        line-height: 3.5rem;
+    }
+
+    /* 그리드 레이아웃 변경: 3열 -> 2열 */
+    #about > .content > .grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: auto; /* 행 높이는 콘텐츠에 맞춰 자동 조정 */
+        gap: 1.5rem; /* 그리드 간격 축소 */
+    }
+
+    /* 필드 내부 좌측 패딩 축소 */
+    #about > .content > .grid > .field {
+        padding-left: 7rem;
+    }
+}
+/* 1. 태블릿 (Tablet, 768px ~ 1024px) */
+@media (max-width: 1024px) {
+    /* 캡션/제목 부분 */
+    #about > .content > .caption {
+        margin-bottom: 3rem;
+        height: 3.5rem;
+    }
+    #about > .content > .caption > .title{
+        font-size: 2.5rem;
+        line-height: 3.5rem;
+    }
+
+    /* 그리드 레이아웃 변경: 3열 -> 2열 */
+    #about > .content > .grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto; /* 행 높이는 콘텐츠에 맞춰 자동 조정 */
+        gap: 1.5rem; /* 그리드 간격 축소 */
+    }
+
+    /* 필드 내부 좌측 패딩 축소 */
+    #about > .content > .grid > .field {
+        padding-left: 5rem;
+    }
+}
+
+/* 2. 모바일 (Mobile, ~ 767px) */
+@media (max-width: 767px) {
+    #about {
+        padding: 4rem 0;
+    }
+
+    #about > .content {
+        width: 95%;
+    }
+
+    /* 캡션/제목 부분 */
+    #about > .content > .caption {
+        margin-bottom: 2rem;
+        height: 3rem;
+    }
+    #about > .content > .caption > .title{
+        font-size: 2rem;
+        line-height: 3rem;
+    }
+    #about > .content > .caption >#section-about>.title-image {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    /* 그리드 레이아웃 변경: 2열 -> 1열 (Stacking) */
+    #about > .content > .grid {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+
+    }
+
+    /* 필드 내부 요소 간격 및 크기 조정 */
+    #about > .content > .grid > .field {
+        gap: 1.5rem;
+     /*   padding-left: 7rem;*/ /* 모바일에서 좌측 불필요한 패딩 제거 */
+        display: flex;
+        flex-direction: row;
+
+    }
+
+    #about > .content > .grid > .field >.about-image {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    #about > .content > .grid > .field > .about-text >.title {
+        font-size: 1rem;
+    }
+    #about > .content > .grid > .field > .about-text >.subtitle {
+        font-size: 0.9rem;
+    }
+}

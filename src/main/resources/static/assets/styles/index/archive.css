@@ -1,0 +1,193 @@
+#archive {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 70vh;
+    padding: 5rem 0;
+    background: #212121;
+}
+#archive > .content {
+    padding: 5rem 0;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+#archive > .content > .caption {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    height: 4rem;
+    margin-bottom: 4rem;
+}
+#archive > .content > .caption > .title{
+    font-size: 3rem;
+    font-family: "Black Han Sans", sans-serif;
+    color: #FFFFFF;
+    line-height: 4rem;
+
+}
+#archive > .content > .caption > .title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background: #eaeaea ;
+    margin-top: 0.5rem;
+}
+#archive > .content > .caption >#section-archive>.title-image {
+    filter: contrast(25%); /* 200%는 원본보다 2배 밝게 만듭니다. */
+    width: 2.5rem;
+    height: 2.5rem;
+    align-self: center;
+}
+#archive > .content > .caption >#section-archive>.title-image:hover {
+    filter: contrast(1%);
+}
+#archive > .content > .box-container {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+#archive > .content > .box-container> .box {
+    top: 0.5rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    opacity: 0;
+    padding: 2rem;
+    pointer-events: none;
+    position: relative;
+    transition-duration: 500ms;
+    transition-property: top, opacity;
+
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+#archive > .content > .box-container> .box > a {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+#archive > .content > .box-container> .box > a > #link {
+    color: #258ddb;;
+}
+#archive > .content > .box-container> .box > a > #link2 {
+    color: #258ddb;;
+}
+#archive > .content > .box-container> .box > a > .image {
+    width: 27rem;
+    height: 10rem;
+    object-position: center;
+    object-fit: cover;
+}
+#archive > .content >.box-container> .box.visible {
+    top: 0;
+    opacity: 1;
+    pointer-events: auto;
+
+}
+#archive > .content >.box-container> .box.visible:hover {
+    transform: scale(1.05);
+    transition: transform .2s ease;
+    transition-property: transform;
+}
+#archive > .content > .box-container > .box:hover a >#link{
+    text-decoration: underline;
+    color: #258ddb;
+}
+#archive > .content > .box-container > .box:hover a >#link2{
+    text-decoration: underline;
+    color: #258ddb;;
+}
+/* 1. 태블릿 (Tablet, 768px ~ 1024px) */
+@media (max-width: 1024px) {
+    /* 캡션/제목 부분 */
+    #archive > .content > .caption {
+        margin-bottom: 3rem;
+        height: 3.5rem;
+    }
+    #archive > .content > .caption > .title{
+        font-size: 2.5rem;
+        line-height: 3.5rem;
+    }
+
+    /* 박스 컨테이너 */
+    #archive > .content > .box-container {
+        gap: 1.5rem; /* 간격 축소 */
+    }
+
+    /* 박스 이미지 너비 조정 */
+    #archive > .content > .box-container > .box > a > .image {
+        width: 20rem; /* 이미지 너비 축소 */
+        height: 8rem;
+    }
+
+    /* 박스 패딩 축소 */
+    #archive > .content > .box-container> .box {
+        padding: 1.5rem;
+    }
+}
+
+/* 2. 모바일 (Mobile, ~ 767px) */
+@media (max-width: 767px) {
+    #archive {
+        padding: 3rem 0;
+    }
+
+    #archive > .content {
+        width: 95%;
+    }
+
+    /* 캡션/제목 부분 */
+    #archive > .content > .caption {
+        margin-bottom: 2rem;
+        height: 3rem;
+    }
+    #archive > .content > .caption > .title{
+        font-size: 2rem;
+        line-height: 3rem;
+    }
+    #archive > .content > .caption >#section-archive>.title-image {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    /* ⭐ 핵심 변경: 박스 컨테이너를 세로로 배치 (Stacking) ⭐ */
+    #archive > .content > .box-container {
+        flex-direction: column; /* 가로 -> 세로 */
+        gap: 1.5rem;
+        width: 100%; /* 전체 너비를 사용하여 중앙 정렬 */
+    }
+
+    /* 개별 박스 너비 조정 */
+    #archive > .content > .box-container> .box {
+        width: 90%; /* 박스 너비를 제한하여 좌우 여백 유지 */
+        max-width: 400px; /* 너무 커지는 것을 방지 */
+        margin: 0 auto; /* 중앙 정렬 */
+        padding: 1rem;
+    }
+
+    /* 박스 이미지 너비 조정 */
+    #archive > .content > .box-container > .box > a > .image {
+        width: 100%; /* 박스 너비에 맞게 조정 */
+        height: auto; /* 비율 유지 */
+        max-height: 150px;
+    }
+
+    /* 텍스트 크기 조정 */
+    #archive > .content > .box-container> .box > a > span {
+        font-size: 0.9rem;
+    }
+
+    /* 호버 효과 제거 또는 단순화 (터치 환경) */
+    #archive > .content >.box-container> .box.visible:hover {
+        transform: none;
+        transition: none;
+    }
+}

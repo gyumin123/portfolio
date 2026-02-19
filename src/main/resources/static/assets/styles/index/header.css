@@ -1,0 +1,206 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Do+Hyeon&family=Lora:ital,wght@0,400..700;1,400..700&family=Nanum+Gothic&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Story+Script&display=swap');
+
+/* 초기 상태: 투명하고 텍스트가 흰색인 헤더 */
+#header {
+    background-color: transparent; /* 배경을 투명하게 설정 */
+    transition: background-color 0.3s ease; /* 부드러운 전환 효과 추가 */
+    position: fixed; /* 페이지 스크롤 시에도 고정되도록 설정 */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#header .home {
+    color:hsla(0, 0%, 100%, .7);
+    transition: color 0.3s ease;
+    /*font-family: "Story Script", sans-serif;*/
+    font-family: "Lora", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3rem;
+    letter-spacing: -3px;
+    padding: 1rem 2rem 1rem 3rem;
+}
+#header .home:hover {
+    color: #ffffff;
+}
+#header .nav {
+    padding-right: 3rem;
+}
+#header .nav button {
+    color:hsla(0, 0%, 100%, .7);
+    transition: color 0.3s ease;
+    /*font-family: "Story Script", sans-serif;*/
+    font-family: "Lora", serif;
+    padding: 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+#header .nav button:hover {
+    /* color: rgb(236,235,233); */
+    color: #ffffff;
+}
+
+
+#header .icon-menu .icon {
+    fill: #fff; /* 아이콘 색상을 흰색으로 설정 */
+    transition: fill 0.3s ease;
+}
+
+#header.scroll-active {
+    background-color: #eaeaea; /* 스크롤 시 배경색 변경 */
+    box-shadow: 0 6px 25px #a9a9a9;
+
+}
+#header.scroll-active .home {
+    color: #000;
+}
+#header.scroll-active .home:hover {
+    color: rgb(101, 101, 101); /* 호버 색상 유지 */
+}
+#header.scroll-active .nav button {
+    color: #000; /* 스크롤 시 텍스트 색상을 검정으로 변경 */
+}
+
+#header.scroll-active .nav .selected a {
+    color: rgb(82,141,216);
+}
+#header.scroll-active .nav button:hover {
+    color: rgb(101, 101, 101); /* 호버 색상 유지 */
+}
+
+
+/* 여기서 부터는 모바일 헤더 */
+
+#mobile-header {
+    display: none;
+}
+/* 모바일 헤더 (전체 컨테이너) */
+#mobile-header {
+    /* 스크롤 시 상단에 고정되도록 sticky 적용 (모바일에서만 보임) */
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 100; /* 항상 최상위에 보이도록 설정 */
+    box-shadow: 0 6px 25px #a9a9a9;
+
+}
+
+/* 헤더 표시 영역 (메뉴 토글 버튼 포함) */
+.mobile-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #eaeaea; /* 스크롤 시 배경색 변경 */
+    /*box-shadow: 0 6px 25px #a9a9a9;*/
+    color: white;
+    position: relative; /* 드롭다운 메뉴의 absolute 기준점 */
+    z-index: 200000;
+}
+#mobile-header >.mobile-header-content > .mobile-home {
+    color:#000000;
+    font-family: "Lora", serif;
+/*    font-family: "Story Script", sans-serif;*/
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    letter-spacing: -3px;
+    cursor: pointer;
+    padding-left: 0.5rem;
+}
+#mobile-header >.mobile-header-content > .mobile-home:hover {
+    color: #4A4A4A;
+}
+
+#menu-toggle {
+    /* 기존 스타일 유지 */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+    padding: 5px 10px;
+
+    /* 👇 회전 기능을 위한 추가 */
+    transition: transform 0.3s ease-in-out; /* 부드러운 전환 효과 */
+}
+#menu-toggle:hover {
+    transform: scale(1.1);
+}
+#menu-toggle.active {
+    transform: rotate(90deg);
+}
+
+#menu-toggle.active:hover {
+    transform: rotate(90deg) scale(1.1);
+}
+.mobile-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #eaeaea;
+    font-family: "Lora", serif;
+/*    font-family: "Story Script", sans-serif;*/
+    font-weight: 500;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    z-index: 99;
+    box-shadow: 0 6px 25px #a9a9a9;
+}
+
+.mobile-nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.mobile-nav li:not(:last-child) {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 1.4rem;
+    color: #4A4A4A;
+    cursor: pointer;
+}
+.mobile-nav li:last-child {
+    display: block;
+    text-decoration: none;
+    font-size: 1.4rem;
+    color: #4A4A4A;
+    padding: 15px 20px 25px 20px;
+    cursor: pointer;
+}
+.mobile-nav li:hover {
+    color: #ff4260;
+    transition-property: color;
+    transition-duration: 0.2s;
+}
+/* JavaScript로 추가될 클래스 */
+.mobile-nav.active {
+    /* 메뉴 항목에 따라 충분히 큰 높이 설정 (이 값이 클수록 더 많은 항목을 표시 가능) */
+    max-height: 500px;
+    transition: max-height 0.4s ease-in;
+}
+
+
+/* -------------------------------------- */
+/* 3. Media Query (반응형 전환점) */
+/* -------------------------------------- */
+@media screen and (max-width: 767px) {
+    /* 1. 데스크톱 헤더 숨기기 */
+    #header {
+        display: none !important;
+    }
+
+    /* 2. 모바일 헤더 표시하기 */
+    /* #mobile-header가 sticky를 위해 block 상태가 되어야 함 */
+    #mobile-header {
+        display: block;
+    }
+}

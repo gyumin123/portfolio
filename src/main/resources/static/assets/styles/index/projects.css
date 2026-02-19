@@ -1,0 +1,333 @@
+#projects {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background: #eaeaea;
+}
+#projects > .content {
+    width: 80%;
+    height: 100%;
+    padding: 7rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#projects > .content > .caption {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    height: 4rem;
+    margin-bottom: 4rem;
+}
+
+#projects > .content > .caption > .title{
+    font-size: 3rem;
+    font-family: "Black Han Sans", sans-serif;
+    color: #000000;
+    line-height: 4rem;
+
+}
+#projects > .content > .caption > .title::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background: #a9a9a9 ;
+    margin-top: 0.5rem;
+}
+
+#projects > .content > .caption >#section-projects>.title-image {
+    filter: contrast(25%);
+    width: 2.5rem;
+    height: 2.5rem;
+    align-self: center;
+}
+#projects > .content > .caption >#section-projects>.title-image:hover {
+    filter: contrast(1);
+}
+
+#projects > .content > .box-contents {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    width: 100%;
+}
+#projects > .content > .box-contents> .box {
+    top: 0.5rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    opacity: 0;
+    padding: 2rem;
+    pointer-events: none;
+    position: relative;
+    transition-duration: 500ms;
+    transition-property: top, opacity;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+   box-shadow: 0 4px 20px rgba(62, 39, 35, 0.15);
+
+}
+#projects > .content >.box-contents> .box.visible {
+    top: 0;
+    opacity: 1;
+    pointer-events: auto;
+
+}
+#projects > .content > .box-contents> .box > .title {
+    /*background-color: #f94148;*/
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: 500;
+    width: 11rem;
+    text-align: center;
+    padding: 0.5rem 0;
+    border-radius: 0.5rem;
+}
+#projects > .content > .box-contents> .box.lunch > .title {
+/*    background-color: #f94148;*/
+    background-color: #000000;
+
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: 500;
+    width: 20rem;
+    text-align: center;
+    padding: 0.5rem 0;
+    border-radius: 0.5rem;
+}
+#projects > .content > .box-contents> .box.programmers > .title {
+    /*    background-color: #f94148;*/
+    background-color: #000000;
+
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: 500;
+    width: 20rem;
+    text-align: center;
+    padding: 0.5rem 0;
+    border-radius: 0.5rem;
+}
+#projects > .content > .box-contents> .box.Road > .title {
+    /*    background-color: #f94148;*/
+    background-color: #000000;
+
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: 500;
+    width: 20rem;
+    text-align: center;
+    padding: 0.5rem 0;
+    border-radius: 0.5rem;
+}
+#projects > .content > .box-contents> .box > .date {
+    font-size: 1rem;
+    padding: 0.7rem 0;
+    font-weight: 300;
+    color: #4A4A4A;
+    position: relative;
+}
+#projects > .content > .box-contents> .box > .date::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background: #eaeaea ;
+    margin-top: 0.5rem;
+}
+#projects > .content > .box-contents> .box > .project-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+ .ul-list  {
+    list-style-type: disc; !important;
+    padding-inline: 1.4rem; /* 브라우저 기본값(약 40px)으로 복원 */
+    margin-block: 1em;
+     font-weight: 500;
+
+}
+#projects > .content > .box-contents> .box > .address {
+    color: #258ddb;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+#projects > .content > .box-contents> .box > .address:hover {
+    text-decoration: underline;
+}
+#projects > .content > .box-contents> .box > .address::before {
+    content: "";
+    width: 4px;
+    height: 16px;
+    background: linear-gradient(135deg, #4da6ff 0%, #005fcc 100%);
+    border-radius: 2px;
+    display: inline-block;
+    margin-right: 0.5rem;
+}
+#projects > .content > .box-contents> .box > .skills {
+    margin: 1rem 0;
+    padding: 0.5rem 0;
+    /*border: 1px solid #f9c51d;*/
+    border : 1px solid #4A4A4A;
+    text-align: center;
+    width: 11rem;
+    border-radius: 0.8rem;
+    color: #000000;
+    /*background: rgba(249, 197, 29, .2);*/
+    background: #d8d8d8;
+}
+#projects > .content > .box-contents> .box >.buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    font-weight: 500;
+}
+#projects > .content > .box-contents> .box >.buttons > button {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 1.1rem;
+    border: #666666 solid 0.0625rem;
+    padding: 0.3rem 0.4rem;
+    border-radius: 0.4rem;
+}
+#projects > .content > .box-contents> .box >.buttons > button > .img {
+    width: 1rem;
+    height: 1rem;
+}
+@media (max-width: 1024px) {
+    /* 캡션/제목 부분 */
+    #projects > .content > .caption {
+        margin-bottom: 3rem;
+        height: 3.5rem;
+    }
+    #projects > .content > .caption > .title{
+        font-size: 2.5rem;
+        line-height: 3.5rem;
+    }
+
+    /* 그리드 레이아웃: 2열 유지, 간격 축소 */
+    #projects > .content > .box-contents {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    /* 개별 박스 패딩 축소 */
+    #projects > .content > .box-contents > .box {
+        padding: 1.5rem;
+    }
+
+    /* 박스 내부 요소 크기 조정 */
+    #projects > .content > .box-contents > .box > .title {
+        font-size: 1.1rem;
+        width: 10rem;
+    }
+    /* 특정 프로젝트의 긴 제목 너비 조정 */
+    #projects > .content > .box-contents> .box.lunch > .title {
+        width: 17rem;
+    }
+    #projects > .content > .box-contents> .box.programmers > .title {
+        width: 17rem;
+    }
+    #projects > .content > .box-contents> .box.Road > .title {
+        width: 17rem;
+    }
+
+    #projects > .content > .box-contents> .box > .project-title {
+        font-size: 1.2rem;
+    }
+
+    #projects > .content > .box-contents> .box > .skills {
+        width: 10rem;
+        font-size: 0.95rem;
+    }
+
+    /* 버튼 크기 조정 */
+    #projects > .content > .box-contents> .box >.buttons > button {
+        font-size: 1rem;
+        padding: 0.2rem 0.3rem;
+    }
+}
+
+/* 2. 모바일 (Mobile, ~ 767px) */
+@media (max-width: 767px) {
+    #projects {
+        padding: 3rem 0;
+    }
+
+    #projects > .content {
+        width: 95%;
+    }
+
+    /* 캡션/제목 부분 */
+    #projects > .content > .caption {
+        margin-bottom: 2rem;
+        height: 3rem;
+    }
+    #projects > .content > .caption > .title{
+        font-size: 2rem;
+        line-height: 3rem;
+    }
+    #projects > .content > .caption >#section-projects>.title-image {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    /* ⭐ 핵심 변경: 그리드 레이아웃 1열로 변경 (Stacking) ⭐ */
+    #projects > .content > .box-contents {
+        grid-template-columns: 1fr; /* 1열로 세로 배치 */
+        gap: 1.5rem;
+    }
+
+    /* 개별 박스 패딩 축소 */
+    #projects > .content > .box-contents > .box {
+        padding: 1.2rem;
+    }
+
+    /* 박스 내부 요소 크기 조정 */
+    #projects > .content > .box-contents > .box > .title {
+        font-size: 1rem;
+        width: 8rem;
+    }
+    #projects > .content > .box-contents> .box.lunch > .title {
+        text-align: center;
+    }
+    #projects > .content > .box-contents> .box.Road > .title {
+        text-align: center;
+    }
+
+    #projects > .content > .box-contents> .box > .date {
+        font-size: 0.9rem;
+    }
+    #projects > .content > .box-contents> .box > .project-title {
+        font-size: 1.1rem;
+    }
+
+    .ul-list {
+        font-size: 0.9rem;
+        padding-inline: 1.2rem;
+    }
+
+    #projects > .content > .box-contents> .box > .skills {
+        width: 9rem;
+        font-size: 0.9rem;
+        margin: 0.8rem 0;
+    }
+
+    /* 버튼 크기 조정 */
+    #projects > .content > .box-contents> .box >.buttons {
+        gap: 0.8rem;
+    }
+    #projects > .content > .box-contents> .box >.buttons > button {
+        font-size: 0.9rem;
+        padding: 0.2rem 0.3rem;
+    }
+    #projects > .content > .box-contents> .box >.buttons > button > .img {
+        width: 0.8rem;
+        height: 0.8rem;
+    }
+}
