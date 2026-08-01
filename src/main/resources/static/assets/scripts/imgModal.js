@@ -191,61 +191,97 @@ document.addEventListener('DOMContentLoaded', function() {
     // 여기서 말하는 인덱스는 박스순서임 그리드 순서
     initImageModalButtons('#projects', '.imageLoad', (index) => {
         // 인덱스에 따라 이미지 배열 반환
-        if (index === 0) {
-            // 💡 프로젝트 1의 이미지를 로컬 폴더 경로로 지정
-            return [
-                // HTML 파일 기준의 상대 경로를 사용해야 합니다.
-                '/assets/images/Lunch/1.jpg',
-                '/assets/images/Lunch/2.jpg',
-                '/assets/images/Lunch/3.jpg',
-                '/assets/images/Lunch/4.jpg',
-                '/assets/images/Lunch/5.jpg'
-            ];
-        } else if (index === 1) {
-            // 💡 프로젝트 2의 이미지를 로컬 폴더 경로로 지정
-            return [
-                '/assets/images/Programmers/programmers1.png',
-                '/assets/images/Programmers/programmers2.png'
-            ];
-        } else if (index === 2) {
-            return [
-                '/assets/images/cors/slide01.jpg',
-                '/assets/images/cors/slide02.jpg',
-                '/assets/images/cors/slide03.jpg',
-                '/assets/images/cors/slide04.jpg',
-                '/assets/images/cors/slide05.jpg',
-                '/assets/images/cors/slide06.jpg',
-                '/assets/images/cors/slide07.jpg',
-                '/assets/images/cors/slide08.jpg',
-                '/assets/images/cors/slide09.jpg',
-                '/assets/images/cors/slide10.jpg',
-                '/assets/images/cors/slide11.jpg',
-                '/assets/images/cors/slide12.jpg',
-                '/assets/images/cors/slide13.jpg',
-                '/assets/images/cors/slide14.jpg',
-                '/assets/images/cors/slide15.jpg',
-                '/assets/images/cors/slide16.jpg',
-                '/assets/images/cors/slide17.jpg',
-                '/assets/images/cors/slide18.jpg',
-                '/assets/images/cors/slide19.jpg',
-                '/assets/images/cors/slide20.jpg',
-                '/assets/images/cors/slide21.jpg',
-                '/assets/images/cors/slide22.jpg',
-            ];
-        }else if (index === 3) {
-            return [
-                './images/Lunch/1.jpg',
-            ];
-        }else if (index === 4) {
-            return [
-                './images/Lunch/1.jpg',
-            ];
-        }else if (index === 5) {
-            return [
-                './images/Lunch/1.jpg',
-            ];
+        switch (index) {
+            case 0:
+                return [
+                    '/assets/images/bankscope/1.jpg',
+                    '/assets/images/bankscope/2.jpg',
+                    '/assets/images/bankscope/3.jpg',
+                    '/assets/images/bankscope/4.jpg',
+                    '/assets/images/bankscope/5.jpg',
+                    '/assets/images/bankscope/6.jpg',
+                    '/assets/images/bankscope/7.jpg',
+                    '/assets/images/bankscope/8.jpg',
+                    '/assets/images/bankscope/9.jpg',
+                    '/assets/images/bankscope/10.jpg',
+                    '/assets/images/bankscope/11.jpg',
+                    '/assets/images/bankscope/12.jpg',
+                    '/assets/images/bankscope/13.jpg',
+                    '/assets/images/bankscope/14.jpg',
+                    '/assets/images/bankscope/15.jpg',
+                    '/assets/images/bankscope/16.jpg',
+                    '/assets/images/bankscope/17.jpg',
+                    '/assets/images/bankscope/18.jpg',
+                    '/assets/images/bankscope/19.jpg',
+                    '/assets/images/bankscope/20.jpg',
+                    '/assets/images/bankscope/21.jpg',
+                    '/assets/images/bankscope/22.jpg',
+                    '/assets/images/bankscope/23.jpg',
+                    '/assets/images/bankscope/24.jpg'
+
+                ]
+            case 1:
+                return [
+                    '/assets/images/cors/slide01.jpg',
+                    '/assets/images/cors/slide02.jpg',
+                    '/assets/images/cors/slide03.jpg',
+                    '/assets/images/cors/slide04.jpg',
+                    '/assets/images/cors/slide05.jpg',
+                    '/assets/images/cors/slide06.jpg',
+                    '/assets/images/cors/slide07.jpg',
+                    '/assets/images/cors/slide08.jpg',
+                    '/assets/images/cors/slide09.jpg',
+                    '/assets/images/cors/slide10.jpg',
+                    '/assets/images/cors/slide11.jpg',
+                    '/assets/images/cors/slide12.jpg',
+                    '/assets/images/cors/slide13.jpg',
+                    '/assets/images/cors/slide14.jpg',
+                    '/assets/images/cors/slide15.jpg',
+                    '/assets/images/cors/slide16.jpg',
+                    '/assets/images/cors/slide17.jpg',
+                    '/assets/images/cors/slide18.jpg',
+                    '/assets/images/cors/slide19.jpg',
+                    '/assets/images/cors/slide20.jpg',
+                    '/assets/images/cors/slide21.jpg',
+                    '/assets/images/cors/slide22.jpg',
+                ];
+            case 2:
+                return [
+                    '/assets/images/TireCast/1.jpg',
+                    '/assets/images/TireCast/2.jpg',
+                    '/assets/images/TireCast/3.jpg',
+                    '/assets/images/TireCast/4.jpg',
+                    '/assets/images/TireCast/5.jpg',
+                    '/assets/images/TireCast/6.jpg',
+                    '/assets/images/TireCast/7.jpg',
+                    '/assets/images/TireCast/8.jpg',
+                    '/assets/images/TireCast/9.jpg',
+                    '/assets/images/TireCast/10.jpg',
+                    '/assets/images/TireCast/11.jpg',
+                    '/assets/images/TireCast/12.jpg',
+                ]
+            case 3:
+                return [
+                    // HTML 파일 기준의 상대 경로를 사용해야 합니다.
+                    '/assets/images/Lunch/1.jpg',
+                    '/assets/images/Lunch/2.jpg',
+                    '/assets/images/Lunch/3.jpg',
+                    '/assets/images/Lunch/4.jpg',
+                    '/assets/images/Lunch/5.jpg'
+                ]
+            case 4:
+                return [
+                    '/assets/images/Programmers/programmers1.png',
+                    '/assets/images/Programmers/programmers2.png'
+                ]
+            case 5:
+                return [
+
+                ]
+            default:
+                return false;
+
         }
-        return [];
     });
 
 });
