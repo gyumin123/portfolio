@@ -109,7 +109,7 @@ $readmeButtons.forEach((btn, index) => {
 
             readmeContent =`
                 <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
-                <p style="color: #6a6a6a; margin-bottom: 20px;">2026.01 - 2026.02 (팀 프로젝트)</p>
+                <p style="color: #6a6a6a; margin-bottom: 20px;">2026.01 - 2026.02 (3인 팀 프로젝트)</p>
                 
                 <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Key Features</h4>
                 <ul>
@@ -132,7 +132,7 @@ $readmeButtons.forEach((btn, index) => {
 
             readmeContent = `
         <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
-        <p style="color: #6a6a6a; margin-bottom: 20px;">2026.07 (1인 개인 프로젝트)</p>
+        <p style="color: #6a6a6a; margin-bottom: 20px;">2026.07 (1인 프로젝트)</p>
 
         <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
         <p><a href="https://tirecast.gmpark.dev/" target="_blank">https://tirecast.gmpark.dev</a></p>
