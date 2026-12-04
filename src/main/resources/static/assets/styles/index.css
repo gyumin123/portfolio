@@ -1,11 +1,12 @@
-@import "index/header.css";
-@import "index/main.css";
-@import "index/about.css";
-@import "index/skills.css";
-@import "index/archive.css";
-@import "index/projects.css";
-@import "index/education.css";
-@import "index/modal.css";
+/* 배포 시 CSS를 바꿨다면 아래 ?v= 값과 home.html의 index.css?v= 값을 같이 올릴 것 (Cloudflare 캐시 우회) */
+@import "index/header.css?v=20261204a";
+@import "index/main.css?v=20261204a";
+@import "index/about.css?v=20261204a";
+@import "index/skills.css?v=20261204a";
+@import "index/archive.css?v=20261204a";
+@import "index/projects.css?v=20261204a";
+@import "index/education.css?v=20261204a";
+@import "index/modal.css?v=20261204a";
 
 
 
