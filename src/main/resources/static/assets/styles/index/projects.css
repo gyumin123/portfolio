@@ -132,6 +132,19 @@
     color: #4A4A4A;
     position: relative;
 }
+#projects > .content > .box-contents> .box > .date > .award {
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0 0.5rem;
+    line-height: 1.3;
+    border-radius: 0.4rem;
+    background: #fff4d1;
+    border: 1px solid #f3c64b;
+    color: #7a5600;
+    font-size: 0.85em;
+    font-weight: 600;
+    white-space: nowrap;
+}
 #projects > .content > .box-contents> .box > .date::after {
     content: "";
     display: block;
@@ -151,6 +164,7 @@
 
 }
 #projects > .content > .box-contents> .box > .address {
+    margin-top: auto; /* 주소·기술스택·버튼 묶음을 박스 하단에 고정 → 같은 줄 박스끼리 위치 정렬 */
     color: #258ddb;
     position: relative;
     display: flex;

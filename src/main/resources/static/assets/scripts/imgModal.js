@@ -189,10 +189,37 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // 여기서 말하는 인덱스는 박스순서임 그리드 순서
-    initImageModalButtons('#projects', '.imageLoad', (index) => {
-        // 인덱스에 따라 이미지 배열 반환
-        switch (index) {
-            case 0:
+    initImageModalButtons('#projects', '.imageLoad', (index, btn) => {
+        // 박스 순서(index)가 아니라 박스 클래스로 이미지 배열 반환 → 프로젝트 순서를 바꿔도 섞이지 않음
+        const classes = btn.closest('.box').classList;
+        const key = ['bankscope', 'Road', 'townsignal', 'tirecast', 'lunch', 'programmers'].find(c => classes.contains(c));
+        switch (key) {
+            case 'townsignal':
+                return [
+                    '/assets/images/townsignal/1.jpg',
+                    '/assets/images/townsignal/2.jpg',
+                    '/assets/images/townsignal/3.jpg',
+                    '/assets/images/townsignal/4.jpg',
+                    '/assets/images/townsignal/5.jpg',
+                    '/assets/images/townsignal/6.jpg',
+                    '/assets/images/townsignal/7.jpg',
+                    '/assets/images/townsignal/8.jpg',
+                    '/assets/images/townsignal/10.jpg',
+                    '/assets/images/townsignal/11.jpg',
+                    '/assets/images/townsignal/12.jpg',
+                    '/assets/images/townsignal/13.jpg',
+                    '/assets/images/townsignal/14.jpg',
+                    '/assets/images/townsignal/15.jpg',
+                    '/assets/images/townsignal/16.jpg',
+                    '/assets/images/townsignal/17.jpg',
+                    '/assets/images/townsignal/18.jpg',
+                    '/assets/images/townsignal/19.jpg',
+                    '/assets/images/townsignal/20.jpg',
+                    '/assets/images/townsignal/21.jpeg',
+                    '/assets/images/townsignal/22.jpeg',
+
+                ];
+            case 'bankscope':
                 return [
                     '/assets/images/bankscope/1.jpg',
                     '/assets/images/bankscope/2.jpg',
@@ -220,7 +247,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     '/assets/images/bankscope/24.jpg'
 
                 ]
-            case 1:
+            case 'Road':
                 return [
                     '/assets/images/cors/slide01.jpg',
                     '/assets/images/cors/slide02.jpg',
@@ -245,7 +272,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     '/assets/images/cors/slide21.jpg',
                     '/assets/images/cors/slide22.jpg',
                 ];
-            case 2:
+            case 'tirecast':
                 return [
                     '/assets/images/TireCast/1.jpg',
                     '/assets/images/TireCast/2.jpg',
@@ -260,7 +287,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     '/assets/images/TireCast/11.jpg',
                     '/assets/images/TireCast/12.jpg',
                 ]
-            case 3:
+            case 'lunch':
                 return [
                     // HTML 파일 기준의 상대 경로를 사용해야 합니다.
                     '/assets/images/Lunch/1.jpg',
@@ -269,14 +296,10 @@ document.addEventListener('DOMContentLoaded', function() {
                     '/assets/images/Lunch/4.jpg',
                     '/assets/images/Lunch/5.jpg'
                 ]
-            case 4:
+            case 'programmers':
                 return [
                     '/assets/images/Programmers/programmers1.png',
                     '/assets/images/Programmers/programmers2.png'
-                ]
-            case 5:
-                return [
-
                 ]
             default:
                 return false;

@@ -77,8 +77,11 @@ $readmeButtons.forEach((btn, index) => {
     btn.addEventListener('click', () => {
         let readmeContent = '';
         let readmeTitle = 'README.md'; // 기본 제목
+        // 박스 순서(index)가 아니라 박스 클래스로 구분 → 프로젝트 순서를 바꿔도 내용이 섞이지 않음
+        const box = btn.closest('.box');
+        const is = (name) => box.classList.contains(name);
         // 💡 인덱스에 따른 내용과 제목 설정
-        if (index === 0) {
+        if (is('bankscope')) {
             const titleElement = btn.closest('.box').querySelector('.project-title');
             readmeTitle = titleElement ? titleElement.textContent : 'BankScope: AI 기반 옴니채널 금융 플랫폼';
 
@@ -103,30 +106,55 @@ $readmeButtons.forEach((btn, index) => {
                 <strong>AI/Data:</strong> Python, Scikit-learn, Pandas<br>
                 <strong>Infra & Security:</strong> GCP, Nginx, Bcrypt, AES-256</p>
             `;
-        } else if (index === 1) {
+        } else if (is('Road')) {
             const titleElement = btn.closest('.box').querySelector('.project-title');
             readmeTitle = titleElement ? titleElement.textContent : 'CORS: Connecting Style to RoadShop';
 
             readmeContent =`
                 <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
                 <p style="color: #6a6a6a; margin-bottom: 20px;">2026.01 - 2026.02 (3인 팀 프로젝트)</p>
-                
-                <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Key Features</h4>
+
+                <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
+                <p><a href="https://cors.gmpark.dev" target="_blank">https://cors.gmpark.dev</a></p>
+
+                <h4>Summary</h4>
+                <p>자사몰 구축 인프라가 부족한 <strong>소규모 로드샵</strong>의 오프라인 상품을 온라인으로 연결하는 중개 플랫폼입니다. 일반 사용자와 매장 점주(판매자)의 기능을 분리하고, 온라인 결제와 오프라인 매장 예약을 함께 제공합니다. 저는 프로젝트 초기 구조와 회원·인증, 고객·판매자 기능, 주문 이후 처리를 맡았습니다.</p>
+
+                <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">1. 프로젝트 초기 구조와 회원·인증</h4>
                 <ul>
-                    <li><strong>Dual-Track System:</strong> 일반 사용자(Customer)와 매장 점주(Owner)의 <strong>권한과 기능을 철저히 분리</strong>하여 설계 (Security Role 기반 접근 제어)</li>
-                    <li><strong>Hybrid Commerce:</strong> 온라인 상품 결제(Payment)뿐만 아니라 오프라인 매장 방문을 위한 <strong>실시간 예약 시스템(Reservation)</strong> 동시 구현</li>
-                    <li><strong>Owner Dashboard:</strong> 점주 전용 페이지를 구축하여 상품 관리 및 매출/예약 추이를 시각화한 <strong>통계 그래프(OwnerGraph)</strong> 제공</li>
-                    <li><strong>Personalized Logic:</strong> 사용자 활동 기반의 <strong>취향 맞춤 매장 추천(RecommendedShop)</strong> 기능 탑재</li>
+                    <li><strong>Spring Boot + Thymeleaf + MyBatis(MariaDB)</strong>로 프로젝트를 처음 세웠습니다.</li>
+                    <li>로그인·회원가입, <strong>BCrypt</strong> 비밀번호 암호화, 비밀번호 재설정을 구현했습니다. 비밀번호는 '찾기' 대신 '재설정' 방식으로 바꿨습니다.</li>
+                    <li><strong>카카오·네이버 소셜 로그인(OAuth)</strong>을 연동했습니다.</li>
+                    <li><strong>권한 접근 제어</strong>: 사용자와 판매자가 상대방 전용 페이지에 접근하면 막고 리다이렉트하도록 모든 컨트롤러에 검증을 넣었습니다. 판매자 쪽은 직원 등급(레벨)마다 매장 삭제·환불 승인 권한을 나눴고, 사이트 관리자 로그인도 만들었습니다.</li>
                 </ul>
 
-                <h4>Development Focus</h4>
-                <p>단순한 쇼핑몰을 넘어 <strong>예약</strong>과 <strong>통계</strong> 기능이 포함된 복합 플랫폼입니다. 기능별(회원, 쇼핑, 결제, 예약, 관리자)로 Controller를 명확히 모듈화하여 유지보수성을 높이는 데 주력했습니다.</p>
+                <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">2. 고객 쪽 기능</h4>
+                <ul>
+                    <li><strong>매장 예약:</strong> 예약 테이블을 설계하고, 상품 페이지에서 단일 상품도 예약할 수 있게 했습니다. 지난 날짜는 선택할 수 없고, 대기 상태에서만 취소할 수 있습니다.</li>
+                    <li><strong>마이페이지 전체:</strong> 회원정보·주소 수정, 관심매장·찜한 상품 CRUD, 구매내역, 포인트 확인, 회원 탈퇴</li>
+                    <li><strong>상품·매장 목록:</strong> 페이지네이션을 넣고, 사용자 주소를 기준으로 같은 지역 매장을 추천합니다.</li>
+                    <li><strong>주변 매장 지도:</strong> 카카오맵 API로 사용자 주소를 좌표로 바꾸고, 내 위치 커스텀 마커와 주변 매장 마커를 표시했습니다.</li>
+                    <li><strong>반응형 UI:</strong> 모바일 전용 헤더·푸터 fragment를 만들고, 메인·마이페이지·로그인을 반응형으로 바꿨습니다.</li>
+                </ul>
+
+                <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">3. 판매자(점주) 쪽 기능</h4>
+                <ul>
+                    <li><strong>판매자 메인:</strong> 판매 내역 테이블과 상태 변경, 등록 상품 수정·수정 취소, 카테고리 검증</li>
+                    <li>직원 관리(등록·수정), 매출 흐름 그래프 페이지, 매장 삭제 API</li>
+                    <li>상품·매장 등록 시 유효성 검사와 데이터 정규화(<strong>Validator</strong>)</li>
+                </ul>
+
+                <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">4. 주문 이후 처리</h4>
+                <ul>
+                    <li><strong>구매 확정 → 환불 요청 → 승인·거절</strong> 흐름을 상태값으로 나눠 구현했습니다. 환불이 거절되면 매장 문의로 안내하고 구매 확정으로 처리합니다.</li>
+                    <li>배송 중 상태와 운송장 등록, 주문 취소·거절 과정을 세분화했습니다.</li>
+                </ul>
 
                 <h4>Tech Stack</h4>
-                <p>Java, Spring Boot, Spring Security, JPA, MySQL, Thymeleaf, Toss Payments API</p>
+                <p>Java, Spring Boot, Thymeleaf, MyBatis, MariaDB, BCrypt, Kakao·Naver OAuth, Kakao Map API, Toss Payments API</p>
             `;
 
-        } else if (index === 2) {
+        } else if (is('tirecast')) {
             const titleElement = btn.closest('.box').querySelector('.project-title');
             readmeTitle = titleElement ? titleElement.textContent : 'TireCast: AI 타이어 안전 진단 서비스';
 
@@ -163,7 +191,7 @@ $readmeButtons.forEach((btn, index) => {
         <strong>Infra:</strong> GCP, Nginx, Cloudflare, Linux(Ubuntu), systemd</p>
     `;
         }
-        else if (index === 3) {
+        else if (is('lunch')) {
             const titleElement = btn.closest('.box').querySelector('.project-title');
             readmeTitle = titleElement ? titleElement.textContent : 'README.md';
 
@@ -181,7 +209,7 @@ $readmeButtons.forEach((btn, index) => {
                     <p>점심 메뉴 선택의 어려움에서 착안하여 개발하였습니다..</p>
                 `;
         }
-        else if (index === 4) {
+        else if (is('programmers')) {
             readmeContent =`
                  <p style="font-weight: bold; margin-bottom: 20px;">프로그래머스 UI/UX 클론 코딩</p>
             <p style="color: #6a6a6a; margin-bottom: 20px;">2025.12.8 - 2025.12.09 (1인 프로젝트)</p>
@@ -200,8 +228,60 @@ $readmeButtons.forEach((btn, index) => {
             <li>기본 Hooks를 활용하여 클론 UI 내부의 간단한 상태 관리 및 생명주기를 제어해 봄.</li>
              <li>React Router DOM으로 간단한 페이지 이동 처리와 애플리케이션의 기본 구조를 구축함.</li>
                 </ul>`;
-        } else if ( index === 8) {
+        } else if ( is('townsignal')) {
+            readmeTitle = box.querySelector('.project-title').textContent;
 
+            readmeContent = `
+        <p style="font-weight: bold; margin-bottom: 20px;">TownSignal: ${readmeTitle}</p>
+        <p style="color: #6a6a6a; margin-bottom: 20px;">2026.09 ~ 2026.12 (5인 팀 프로젝트 / 팀장)</p>
+
+        <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Award</h4>
+        <p>🏆 <strong>2026 Y.A.B 해커톤 대회 장려상</strong> 수상</p>
+
+        <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
+        <p><a href="https://town-signal.vercel.app/" target="_blank">https://town-signal.vercel.app</a></p>
+
+        <h4>Summary</h4>
+        <p>서울의 청년 예비창업자가 나이·자본금·업종을 입력하면, 받을 수 있는 지원금을 자치구별로 계산해 <strong>가용 예산</strong>을 구하고 그 예산 안에서 창업 후보 행정동을 추천하는 서비스입니다. 저는 <strong>팀장</strong>으로서 설계·문서를 총괄하고 백엔드·배포, 지원사업 데이터, 모델 학습을 맡았습니다.</p>
+
+        <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">1. 팀장: 설계와 문서 총괄</h4>
+        <ul>
+            <li>타운시그널 전체 명세(v2.7까지), API 명세, 시스템 구조, DB 스키마·ERD, 기술 스택·결정 기록을 작성하고 관리했습니다.</li>
+            <li><strong>Spring → FastAPI</strong>: 자격요건 평가 코드를 배치와 API가 함께 쓰도록 전환했습니다.</li>
+            <li><strong>MySQL → PostgreSQL</strong>: jsonb로 조건 트리를 저장하고, PERCENTILE_CONT로 p10·p50·p90을 계산하기 위해 전환했습니다.</li>
+            <li>모델 서빙 서버와 Redis는 두지 않고, 회원 기능은 빼고 localStorage로 대신해 구조를 단순하게 유지했습니다.</li>
+            <li>수행계획서 v1.1·v1.2를 고쳐 서비스 흐름, 지표와 화면을 잇는 표, 성능 목표를 다시 정리했습니다.</li>
+            <li>멘토링 지적을 반영하고, 최종 발표 체크리스트·스크립트·예상 질문을 정리했습니다.</li>
+        </ul>
+
+        <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">2. 백엔드와 배포</h4>
+        <ul>
+            <li>서버 구조 설계: <strong>FastAPI</strong>(동기 SQLAlchemy 2.0) + common/batch/api 분리</li>
+            <li>배포 구성: <strong>AWS EC2</strong>(시드니) + <strong>ECR</strong> + <strong>Docker Compose</strong>. Vercel의 <code>/api</code> rewrites로 프론트와 연결하고, CI를 통과하면 자동 배포되도록 했습니다.</li>
+            <li>추천 API 응답 시간을 측정해 평균 <strong>0.77초</strong>(목표 1초)를 확인했습니다.</li>
+        </ul>
+
+        <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">3. 지원사업 → 가용 예산 (서비스 핵심)</h4>
+        <ul>
+            <li>지원사업 seed 적재 작업 <code>load_support_seed</code>를 만들었습니다.</li>
+            <li>서울 구청 현금 지원 공고를 직접 구조화·검수했습니다. 통합공고 26건을 정리해 혜택 유형 칼럼을 만들고, "그 밖의 지원" API·화면을 추가했습니다.</li>
+            <li>거주 구(선택) 입력을 설계·구현해 '○○구 거주' 조건을 판정하도록 했습니다.</li>
+            <li>대시보드 "청년 창업 지원 일정"을 만들었습니다. 마감된 공고는 내년 모집 예상 순으로 보여 줍니다.</li>
+        </ul>
+
+        <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">4. 모델 학습</h4>
+        <ul>
+            <li>매출 모델(A) v1을 직접 학습했습니다. <strong>XGBoost 분위수 회귀</strong>(p10·p50·p90)에 범위 보정을 더해 R² 0.933, 예상 매출 범위 적중률 75.0%(보정 전 72.4%)를 얻었습니다.</li>
+            <li>영업 유지 모델의 출력을 개월 분위수(대부분 외삽)에서 <strong>1·3년 생존 확률</strong>로 바꿨고, 예측이 실제와 3%p 안쪽으로 맞습니다.</li>
+            <li>종합점수 가중치를 <strong>백테스트</strong>로 다시 정했습니다. 0.4·0.4·0.2 → 0.6·0.3·0.1로 바꿔 순위 상관 0.79 → 0.94, 상위 20% 적중률 86.6%가 됐습니다.</li>
+        </ul>
+
+        <h4>Tech Stack</h4>
+        <p><strong>Frontend:</strong> React 18, Vite 6, react-router-dom, Leaflet, d3-geo<br>
+        <strong>Backend:</strong> Python 3.11, FastAPI, SQLAlchemy 2.0, PostgreSQL 16<br>
+        <strong>ML:</strong> XGBoost, scikit-survival<br>
+        <strong>Infra:</strong> Vercel, AWS EC2·ECR, Docker Compose, GitHub Actions</p>
+    `;
         } else {
             const titleElement = btn.closest('.box').querySelector('.project-title');
             readmeTitle = titleElement ? titleElement.textContent : '개인 포트폴리오 웹사이트';
