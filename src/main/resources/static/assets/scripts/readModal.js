@@ -94,11 +94,11 @@ $readmeButtons.forEach((btn, index) => {
                     <li><strong>Two-Track 지능형 키오스크:</strong> AI 예측 분석(Random Forest)을 통한 방문 목적 자동 분류 및 계층형(Tree) 직접 접수를 동시 지원하여 고객을 최적의 창구로 배정합니다.</li>
                     <li><strong>초개인화 AI 상품 추천:</strong> 누적된 금융 거래 데이터를 바탕으로 협업 필터링(Cosine Similarity) 모델을 적용해 맞춤형 금융 상품을 큐레이션합니다.</li>
                     <li><strong>직원용 워크스페이스 & Mini-ERP:</strong> 키오스크 대기열을 REST API 기반으로 안전하게 연동하고, 대시보드를 통해 직원 업무 통계와 지점 현황을 시각화하여 효율적인 인력 배치를 지원합니다.</li>
-                    <li><strong>하이브리드 보안 및 인증:</strong> 비밀번호는 Bcrypt 단방향 해시로, 주민등록번호 등 민감 정보는 AES-256 양방향 대칭키로 분리 암호화했습니다. 또한 동적 솔팅(Dynamic Salting)이 적용된 이메일 인증과 외부 Open API 기반 SMS 인증으로 보안성을 극대화했습니다.</li>
+                    <li><strong>하이브리드 보안 및 인증:</strong> 비밀번호는 BCrypt 단방향 해시로, 주민등록번호 등 민감 정보는 AES-256 양방향 대칭키로 분리 암호화했습니다. 또한 동적 솔팅(Dynamic Salting)이 적용된 이메일 인증과 외부 Open API 기반 SMS 인증으로 보안성을 높였습니다.</li>
                 </ul>
 
                 <h4>Development Focus</h4>
-                <p>영남대학교 컴퓨터공학과 4학년 종합설계 과제로, 단순한 학부 수준을 넘어 실제 시중 은행 IT 환경에 부합하는 견고한 아키텍처를 설계하는 데 집중했습니다. 6인 팀의 PM이자 CTO로서 전체적인 프로젝트 매니징과 API 설계를 총괄했습니다. Nginx 리버스 프록시를 활용해 메인 비즈니스 로직(Spring Boot)과 AI/ML 로직(FastAPI) 서버를 분리하는 마이크로서비스 구조를 구축하여 각 생태계의 장점을 극대화했습니다. 또한, 금융 도메인 특유의 복잡한 통계 쿼리와 다중 테이블 JOIN 성능을 최적화하기 위해 MyBatis를 전략적으로 채택하였으며, 데이터의 원자성 보장과 다단계 검증(Validation) 로직을 통해 악의적인 접근을 원천 차단했습니다.</p>
+                <p>영남대학교 컴퓨터공학과 4학년 종합설계 과제로, 단순한 학부 수준을 넘어 실제 시중 은행 IT 환경에 부합하는 견고한 아키텍처를 설계하는 데 집중했습니다. 6인 팀의 PM으로서 프로젝트 관리와 API 설계를 총괄했습니다. Nginx 리버스 프록시를 활용해 메인 비즈니스 로직(Spring Boot)과 AI/ML 로직(FastAPI) 서버를 분리하는 마이크로서비스 구조를 구축해, 각 언어와 프레임워크의 장점을 살렸습니다. 또한, 금융 도메인 특유의 복잡한 통계 쿼리와 다중 테이블 JOIN 성능을 최적화하기 위해 MyBatis를 채택했고, 트랜잭션으로 데이터의 원자성을 보장하는 한편 다단계 입력값 검증(Validation)으로 비정상적인 요청을 차단했습니다.</p>
 
                 <h4>Tech Stack</h4>
                 <p><strong>Frontend:</strong> React.js, Android Studio (Java/Kotlin)<br>
@@ -131,7 +131,7 @@ $readmeButtons.forEach((btn, index) => {
                 <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">2. 고객 쪽 기능</h4>
                 <ul>
                     <li><strong>매장 예약:</strong> 예약 테이블을 설계하고, 상품 페이지에서 단일 상품도 예약할 수 있게 했습니다. 지난 날짜는 선택할 수 없고, 대기 상태에서만 취소할 수 있습니다.</li>
-                    <li><strong>마이페이지 전체:</strong> 회원정보·주소 수정, 관심매장·찜한 상품 CRUD, 구매내역, 포인트 확인, 회원 탈퇴</li>
+                    <li><strong>마이페이지 전체:</strong> 회원정보·주소 수정, 관심 매장·찜한 상품 CRUD, 구매 내역, 포인트 확인, 회원 탈퇴</li>
                     <li><strong>상품·매장 목록:</strong> 페이지네이션을 넣고, 사용자 주소를 기준으로 같은 지역 매장을 추천합니다.</li>
                     <li><strong>주변 매장 지도:</strong> 카카오맵 API로 사용자 주소를 좌표로 바꾸고, 내 위치 커스텀 마커와 주변 매장 마커를 표시했습니다.</li>
                     <li><strong>반응형 UI:</strong> 모바일 전용 헤더·푸터 fragment를 만들고, 메인·마이페이지·로그인을 반응형으로 바꿨습니다.</li>
@@ -197,7 +197,7 @@ $readmeButtons.forEach((btn, index) => {
 
             readmeContent = `
                     <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
-                    <p style="color: #6a6a6a; margin-bottom: 20px;">2025.11 - 2025.12 (4인 팀 프로젝트)</p>
+                    <p style="color: #6a6a6a; margin-bottom: 20px;">2025.11.21 - 2025.11.26 (4인 팀 프로젝트)</p>
                     <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
                     <p><a href="https://whatdoieatforlunch.vercel.app/" target="_blank">https://whatdoieatforlunch.vercel.app/</a></p>
                     <h4>Summary</h4>
@@ -206,27 +206,27 @@ $readmeButtons.forEach((btn, index) => {
                         <li>기술 스택: HTML, CSS, JS (순수 자바스크립트)</li>
                     </ul>
                     <h4>Background</h4>
-                    <p>점심 메뉴 선택의 어려움에서 착안하여 개발하였습니다..</p>
+                    <p>매일 반복되는 점심 메뉴 고민에서 착안해 개발했습니다.</p>
                 `;
         }
         else if (is('programmers')) {
             readmeContent =`
                  <p style="font-weight: bold; margin-bottom: 20px;">프로그래머스 UI/UX 클론 코딩</p>
-            <p style="color: #6a6a6a; margin-bottom: 20px;">2025.12.8 - 2025.12.09 (1인 프로젝트)</p>
+            <p style="color: #6a6a6a; margin-bottom: 20px;">2025.12.08 - 2025.12.09 (1인 프로젝트)</p>
                 <h4>Summary</h4>
                 <ul>
-             <li>**React + Vite** 환경을 이용해 **프로그래머스 메인 페이지의 UI/UX를 클론**하며 리액트 기반 개발 경험을 쌓은 프로젝트입니다.</li>
-             <li>**기술 스택:** React + Vite, CSS Modules, React Router DOM</li>
+             <li><strong>React + Vite</strong> 환경에서 <strong>프로그래머스 메인 페이지의 UI/UX를 클론</strong>하며 React 기반 개발 경험을 쌓은 프로젝트입니다.</li>
+             <li><strong>기술 스택:</strong> React + Vite, CSS Modules, React Router DOM</li>
                 </ul>
                 <h4>Background</h4>
-            <p>React 환경에서 Vite를 활용한 개발 과정을 경험하고, 컴포넌트 기반 UI 설계와 CSS 모듈화를 연습하여 리액트의 기본기를 다지고자 진행하였습니다.</p>
+            <p>React 환경에서 Vite를 활용한 개발 과정을 경험하고, 컴포넌트 기반 UI 설계와 CSS 모듈화를 연습하여 React의 기본기를 다지기 위해 진행했습니다.</p>
                     <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Key Implementations and Learnings</h4>
                 <ul>
-            <li>Vite 환경**에서 빠른 개발 서버 경험과 HMR(Hot Module Replacement) 등의 모던 빌드 도구 이점을 체감함.</li>
-            <li>CSS Modules**를 사용하여 스타일 충돌을 방지하고, 컴포넌트별 스타일 캡슐화를 구현함.</li>
-            <li>프로그래머스 핵심 UI 레이아웃을 컴포넌트 단위로 분리하여 재사용성과 유지보수성을 높여 구성함.</li>
-            <li>기본 Hooks를 활용하여 클론 UI 내부의 간단한 상태 관리 및 생명주기를 제어해 봄.</li>
-             <li>React Router DOM으로 간단한 페이지 이동 처리와 애플리케이션의 기본 구조를 구축함.</li>
+            <li><strong>Vite</strong> 환경에서 빠른 개발 서버와 HMR(Hot Module Replacement) 등 모던 빌드 도구의 이점을 체감했습니다.</li>
+            <li><strong>CSS Modules</strong>로 스타일 충돌을 막고, 컴포넌트별로 스타일을 캡슐화했습니다.</li>
+            <li>프로그래머스의 핵심 UI 레이아웃을 컴포넌트 단위로 나눠 재사용성과 유지보수성을 높였습니다.</li>
+            <li>기본 Hooks로 클론 UI의 간단한 상태와 생명주기를 직접 관리했습니다.</li>
+             <li>React Router DOM으로 페이지 이동을 처리하고 애플리케이션의 기본 구조를 구성했습니다.</li>
                 </ul>`;
         } else if ( is('townsignal')) {
             readmeTitle = box.querySelector('.project-title').textContent;
@@ -255,7 +255,7 @@ $readmeButtons.forEach((btn, index) => {
             <li><strong>MySQL → PostgreSQL</strong>: jsonb로 조건 트리를 저장하고, PERCENTILE_CONT로 p10·p50·p90을 계산하기 위해 전환했습니다.</li>
             <li>모델 서빙 서버와 Redis는 두지 않고, 회원 기능은 빼고 localStorage로 대신해 구조를 단순하게 유지했습니다.</li>
             <li>수행계획서 v1.1·v1.2를 고쳐 서비스 흐름, 지표와 화면을 잇는 표, 성능 목표를 다시 정리했습니다.</li>
-            <li>멘토링 지적을 반영하고, 최종 발표 체크리스트·스크립트·예상 질문을 정리했습니다.</li>
+            <li>멘토링 피드백을 반영하고, 최종 발표 체크리스트·스크립트·예상 질문을 정리했습니다.</li>
         </ul>
 
         <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">2. 백엔드와 배포</h4>
@@ -276,7 +276,7 @@ $readmeButtons.forEach((btn, index) => {
         <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">4. 모델 학습</h4>
         <ul>
             <li>매출 모델(A) v1을 직접 학습했습니다. <strong>XGBoost 분위수 회귀</strong>(p10·p50·p90)에 범위 보정을 더해 R² 0.933, 예상 매출 범위 적중률 75.0%(보정 전 72.4%)를 얻었습니다.</li>
-            <li>영업 유지 모델의 출력을 개월 분위수(대부분 외삽)에서 <strong>1·3년 생존 확률</strong>로 바꿨고, 예측이 실제와 3%p 안쪽으로 맞습니다.</li>
+            <li>영업 유지 모델의 출력을 개월 분위수(대부분 외삽)에서 <strong>1·3년 생존 확률</strong>로 바꿨고, 예측값과 실제값의 차이가 3%p 이내입니다.</li>
             <li>종합점수 가중치를 <strong>백테스트</strong>로 다시 정했습니다. 0.4·0.4·0.2 → 0.6·0.3·0.1로 바꿔 순위 상관 0.79 → 0.94, 상위 20% 적중률 86.6%가 됐습니다.</li>
         </ul>
 
@@ -306,7 +306,7 @@ $readmeButtons.forEach((btn, index) => {
 
                 <h4>Deployment & Infrastructure</h4>
                 <ul>
-                    <li>클라우드(GCP) <strong>Ubuntu 리눅스 환경</strong>에 프로젝트를 배포하고 <code>systemd</code>를 통해 백그라운드 무중단 운영 환경을 세팅했습니다.</li>
+                    <li>클라우드(GCP) <strong>Ubuntu 리눅스 환경</strong>에 프로젝트를 배포하고 <code>systemd</code>를 통해 백그라운드에서 계속 실행되는 운영 환경을 구성했습니다.</li>
                     <li><strong>Nginx 리버스 프록시</strong>를 설정하여 외부 도메인 요청을 내부 톰캣 서버(8081 포트)로 안전하게 포워딩하는 인프라를 구축했습니다.</li>
                 </ul>
 
