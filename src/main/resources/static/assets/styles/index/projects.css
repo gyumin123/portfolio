@@ -340,8 +340,17 @@
         padding-inline: 1.2rem;
     }
 
+    /* 그리드 칸이 내용 폭보다 좁아질 수 있게 (기본값 min-width:auto면 박스가 화면 밖으로 밀려남) */
+    #projects > .content > .box-contents> .box {
+        min-width: 0;
+    }
+
+    /* HTML 인라인 고정 폭(style="width: 24rem" 등)을 모바일에서 해제 → 글자 길이에 맞추고 화면 폭을 넘지 않게 */
     #projects > .content > .box-contents> .box > .skills {
-        width: 9rem;
+        width: fit-content !important;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0.5rem 1rem;
         font-size: 0.9rem;
         margin: 0.8rem 0;
     }

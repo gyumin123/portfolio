@@ -84,6 +84,7 @@
 }
 #about {
     /* height: 100vh; 제거 */
+    height: auto; /* 위쪽 height: 100vh 덮어쓰기 — 내용이 길면 섹션이 늘어남 */
     min-height: 100vh; /* 최소 높이를 100vh로 유지하여 화면 가득 차 보이게 함 */
     padding: 5rem 0; /* 상하 패딩 추가 (콘텐츠가 꽉 찼을 때 대비) */
 }

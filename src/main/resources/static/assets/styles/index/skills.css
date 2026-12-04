@@ -90,6 +90,7 @@
 }
 #skills {
     /* height: 100vh; 제거. 콘텐츠에 따라 높이 자동 조절 */
+    height: auto; /* 위쪽 height: 100vh 덮어쓰기 — 내용이 길면 섹션이 늘어남 */
     min-height: 100vh;
     padding: 5rem 0; /* 상하 패딩 추가 */
 }
