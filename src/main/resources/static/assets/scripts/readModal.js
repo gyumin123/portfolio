@@ -87,7 +87,7 @@ $readmeButtons.forEach((btn, index) => {
 
             readmeContent = `
                 <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
-                <p style="color: #6a6a6a; margin-bottom: 20px;">2026.03 - 2026.06 (영남대학교 컴퓨터공학과 종합설계 캡스톤, 6인 팀 프로젝트 / PM)</p>
+                <p style="color: #6a6a6a; margin-bottom: 20px;">2026.03 - 2026.06 (영남대학교 컴퓨터공학과 졸업작품 · 종합설계 캡스톤, 6인 팀 프로젝트 / PM)</p>
                 
                 <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Key Features</h4>
                 <ul>
@@ -112,7 +112,7 @@ $readmeButtons.forEach((btn, index) => {
 
             readmeContent =`
                 <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
-                <p style="color: #6a6a6a; margin-bottom: 20px;">2026.01 - 2026.02 (3인 팀 프로젝트)</p>
+                <p style="color: #6a6a6a; margin-bottom: 20px;">2026.01 - 2026.02 (코리아 AI아카데미(구 코리아 IT 아카데미), 3인 팀 프로젝트)</p>
 
                 <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
                 <p><a href="https://cors.gmpark.dev" target="_blank">https://cors.gmpark.dev</a></p>
@@ -160,7 +160,7 @@ $readmeButtons.forEach((btn, index) => {
 
             readmeContent = `
         <p style="font-weight: bold; margin-bottom: 20px;">${readmeTitle}</p>
-        <p style="color: #6a6a6a; margin-bottom: 20px;">2026.07 (1인 프로젝트)</p>
+        <p style="color: #6a6a6a; margin-bottom: 20px;">2026.07 (영남대학교 2026 AI부트캠프 · A-STEP AI 서비스 중급, 1인 프로젝트)</p>
 
         <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
         <p><a href="https://tirecast.gmpark.dev/" target="_blank">https://tirecast.gmpark.dev</a></p>
@@ -236,7 +236,11 @@ $readmeButtons.forEach((btn, index) => {
         <p style="color: #6a6a6a; margin-bottom: 20px;">2026.09 ~ 2026.12 (5인 팀 프로젝트 / 팀장)</p>
 
         <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Award</h4>
-        <p>🏆 <strong>2026 Y.A.B 해커톤 대회 장려상</strong> 수상</p>
+        <p>🏆 <strong>2026 Y.A.B 해커톤 대회 장려상</strong> 수상 (2026.11.29)</p>
+        <div class="award-photos">
+            <img src="/assets/images/townsignal/21.jpeg" alt="2026 Y.A.B 해커톤 대회 장려상 상패" style="aspect-ratio: 4 / 3; flex-grow: 4;" draggable="false">
+            <img src="/assets/images/townsignal/22.jpeg" alt="2026 Y.A.B 해커톤 대회 장려상 시상식" style="aspect-ratio: 3 / 4; flex-grow: 2.25;" draggable="false">
+        </div>
 
         <h4 style="border-bottom: 1px solid #ddd; padding-bottom: 5px;">Deployment URL</h4>
         <p><a href="https://town-signal.vercel.app/" target="_blank">https://town-signal.vercel.app</a></p>
