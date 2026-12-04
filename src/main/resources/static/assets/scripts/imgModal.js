@@ -215,9 +215,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     '/assets/images/townsignal/18.jpg',
                     '/assets/images/townsignal/19.jpg',
                     '/assets/images/townsignal/20.jpg',
-                    '/assets/images/townsignal/21.jpeg',
-                    '/assets/images/townsignal/22.jpeg',
-
+                    // 21.jpeg·22.jpeg(수상 사진)는 README 모달의 Award 항목에서 보여 줌
                 ];
             case 'bankscope':
                 return [

@@ -237,3 +237,17 @@
     h2, h3, h4 { margin-top: 15px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
     p, ul, ol { margin-bottom: 15px; }
 }
+/* README 수상 사진: 가로·세로 사진을 같은 높이로 나란히 (flex-grow를 각 사진 비율에 맞춤) */
+#ReadmeModal .content .award-photos {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+#ReadmeModal .content .award-photos > img {
+    flex-basis: 0;
+    min-width: 0;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}

@@ -48,11 +48,13 @@ const $about = $header.querySelector(':scope > .nav >.menu.about');
 const $skills = $header.querySelector(':scope > .nav >.menu.skills');
 const $archive = $header.querySelector(':scope > .nav >.menu.archive');
 const $projects = $header.querySelector(':scope > .nav >.menu.project');
+const $education = $header.querySelector(':scope > .nav >.menu.education');
 const $mobileNav = document.getElementById('mobile-nav-menu');
 const $MobAbout = $mobileNav.querySelector(':scope .about');
 const $MobSkills = $mobileNav.querySelector(':scope .skills');
 const $MobArchive = $mobileNav.querySelector(':scope .archive');
 const $MobProjects = $mobileNav.querySelector(':scope .projects');
+const $MobEducation = $mobileNav.querySelector(':scope .education');
 
 $about.addEventListener('click', function() {
     scrollToAbout()
@@ -90,6 +92,13 @@ $MobProjects.addEventListener('click', function() {
     scrollToProjects()
     closeMobileMenu();
 
+})
+$education.addEventListener('click', function() {
+    scrollToEducation()
+})
+$MobEducation.addEventListener('click', function() {
+    scrollToEducation()
+    closeMobileMenu();
 })
 
 document.addEventListener('DOMContentLoaded', () => {

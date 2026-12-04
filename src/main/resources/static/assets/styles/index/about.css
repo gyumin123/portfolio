@@ -17,7 +17,7 @@
 #about > .content  >.grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: auto;
     width: 100%;
     gap: 2rem;
 
@@ -78,6 +78,9 @@
 }
 #about > .content > .grid > .field > .about-text >.subtitle {
     color: #474747;
+}
+#about > .content > .grid > .field > .about-text >a.subtitle:hover {
+    text-decoration: underline;
 }
 #about {
     /* height: 100vh; 제거 */

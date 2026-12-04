@@ -3,8 +3,8 @@
 
 /* 초기 상태: 투명하고 텍스트가 흰색인 헤더 */
 #header {
-    background-color: transparent; /* 배경을 투명하게 설정 */
-    transition: background-color 0.3s ease; /* 부드러운 전환 효과 추가 */
+    background-color: transparent; /* 메인 위에서는 투명 */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease; /* 부드러운 전환 효과 */
     position: fixed; /* 페이지 스크롤 시에도 고정되도록 설정 */
     top: 0;
     left: 0;
@@ -15,7 +15,7 @@
     justify-content: space-between;
 }
 #header .home {
-    color:hsla(0, 0%, 100%, .7);
+    color: #DEE2F1;
     transition: color 0.3s ease;
     /*font-family: "Story Script", sans-serif;*/
     font-family: "Lora", serif;
@@ -26,13 +26,13 @@
     padding: 1rem 2rem 1rem 3rem;
 }
 #header .home:hover {
-    color: #ffffff;
+    color: #ADC6FF;
 }
 #header .nav {
     padding-right: 3rem;
 }
 #header .nav button {
-    color:hsla(0, 0%, 100%, .7);
+    color: #C2C6D6;
     transition: color 0.3s ease;
     /*font-family: "Story Script", sans-serif;*/
     font-family: "Lora", serif;
@@ -41,8 +41,7 @@
     font-weight: 600;
 }
 #header .nav button:hover {
-    /* color: rgb(236,235,233); */
-    color: #ffffff;
+    color: #ADC6FF;
 }
 
 
@@ -51,28 +50,11 @@
     transition: fill 0.3s ease;
 }
 
+/* 스크롤 시: 메인과 같은 남색(#0E131D) 바 */
 #header.scroll-active {
-    background-color: #eaeaea; /* 스크롤 시 배경색 변경 */
-    box-shadow: 0 6px 25px #a9a9a9;
-
+    background-color: #0E131D;
+    box-shadow: 0 1px 0 rgba(66, 71, 84, 0.6), 0 6px 20px rgba(0, 0, 0, 0.25);
 }
-#header.scroll-active .home {
-    color: #000;
-}
-#header.scroll-active .home:hover {
-    color: rgb(101, 101, 101); /* 호버 색상 유지 */
-}
-#header.scroll-active .nav button {
-    color: #000; /* 스크롤 시 텍스트 색상을 검정으로 변경 */
-}
-
-#header.scroll-active .nav .selected a {
-    color: rgb(82,141,216);
-}
-#header.scroll-active .nav button:hover {
-    color: rgb(101, 101, 101); /* 호버 색상 유지 */
-}
-
 
 /* 여기서 부터는 모바일 헤더 */
 
@@ -86,7 +68,7 @@
     top: 0;
     width: 100%;
     z-index: 100; /* 항상 최상위에 보이도록 설정 */
-    box-shadow: 0 6px 25px #a9a9a9;
+    border-bottom: 1px solid rgba(66, 71, 84, 0.5); /* 메인과 같은 남색 톤 */
 
 }
 
@@ -96,14 +78,14 @@
     justify-content: space-between;
     align-items: center;
     padding: 15px;
-    background-color: #eaeaea; /* 스크롤 시 배경색 변경 */
+    background-color: #0E131D; /* 메인과 같은 남색 */
     /*box-shadow: 0 6px 25px #a9a9a9;*/
     color: white;
     position: relative; /* 드롭다운 메뉴의 absolute 기준점 */
     z-index: 200000;
 }
 #mobile-header >.mobile-header-content > .mobile-home {
-    color:#000000;
+    color:#DEE2F1;
     font-family: "Lora", serif;
 /*    font-family: "Story Script", sans-serif;*/
     font-weight: 400;
@@ -114,7 +96,7 @@
     padding-left: 0.5rem;
 }
 #mobile-header >.mobile-header-content > .mobile-home:hover {
-    color: #4A4A4A;
+    color: #ADC6FF;
 }
 
 #menu-toggle {
@@ -144,7 +126,8 @@
     top: 100%;
     left: 0;
     width: 100%;
-    background-color: #eaeaea;
+    background-color: #0E131D;
+    border-top: 1px solid rgba(66, 71, 84, 0.4);
     font-family: "Lora", serif;
 /*    font-family: "Story Script", sans-serif;*/
     font-weight: 500;
@@ -152,7 +135,7 @@
     overflow: hidden;
     transition: max-height 0.4s ease-out;
     z-index: 99;
-    box-shadow: 0 6px 25px #a9a9a9;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
 .mobile-nav ul {
@@ -165,19 +148,19 @@
     padding: 15px 20px;
     text-decoration: none;
     font-size: 1.4rem;
-    color: #4A4A4A;
+    color: #C2C6D6;
     cursor: pointer;
 }
 .mobile-nav li:last-child {
     display: block;
     text-decoration: none;
     font-size: 1.4rem;
-    color: #4A4A4A;
+    color: #C2C6D6;
     padding: 15px 20px 25px 20px;
     cursor: pointer;
 }
 .mobile-nav li:hover {
-    color: #ff4260;
+    color: #ADC6FF;
     transition-property: color;
     transition-duration: 0.2s;
 }

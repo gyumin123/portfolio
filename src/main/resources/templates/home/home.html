@@ -25,6 +25,7 @@
         <button class="menu skills">Skills</button>
         <button class="menu archive">Archiving</button>
         <button class="menu project">Projects</button>
+        <button class="menu education">Education</button>
     </nav>
 </header>
 <header id="mobile-header">
@@ -40,32 +41,30 @@
             <li class="skills">Skills</li>
             <li class="archive">Archiving</li>
             <li class="projects">Projects</li>
+            <li class="education">Education</li>
         </ul>
     </nav>
 </header>
-<main id="main" >
-    <img src= "/assets/images/back.jpg" class="image" alt="메인이미지" draggable="false" >
-    <!--<video class="video" autoplay loop muted playsinline>
-        <source src="./images/video.mp4" type="video/mp4">
-    </video >-->
-    <h1 class="title">
-        -박규민-
-        <br>
-        백엔드 개발자 포트폴리오
-    </h1>
-    <hr class="Masthead_divider__n46XD">
-    <div id="subtitle">
-    <span class="words">
-        안녕하세요
-        <br>
-        본질에 집중하는 개발자
-        <br>
-        박규민 입니다.</span>
+<main id="main">
+    <img src="/assets/images/back.jpg" class="image" alt="메인이미지" draggable="false">
+    <!-- 사진 위 어두운 그라데이션 (글자 가독성) -->
+    <div class="scrim scrim-vertical" aria-hidden="true"></div>
+    <div class="scrim scrim-horizontal" aria-hidden="true"></div>
 
-    </div>
-    <button id="more" class="more">
-        더 알아보기 ↓
-    </button>
+    <section class="hero">
+        <div class="hero-text">
+            <span class="eyebrow">BACKEND DEVELOPER PORTFOLIO</span>
+            <h1 class="title">박규민<br>백엔드 개발자 포트폴리오</h1>
+            <p class="intro" id="subtitle"><span class="words">안녕하세요, 본질에 집중하는 개발자 박규민입니다.</span></p>
+        </div>
+        <div class="hero-actions">
+            <button id="more" class="more" type="button">
+                <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                더 알아보기
+            </button>
+            <p class="tagline">안정적인 시스템 설계와 명확한 문제 해결을 지향합니다.</p>
+        </div>
+    </section>
 </main>
 <section id="about">
     <div class="content">
@@ -112,10 +111,31 @@
                 </div>
             </div>
             <div class="field">
-                <img class="about-image" src="/assets/images/email.svg" alt="생년월일" draggable="false">
+                <img class="about-image" src="/assets/images/education.svg" alt="학력" draggable="false">
                 <div class="about-text">
                     <span class="title">학력</span>
                     <span class="subtitle">영남대학교(컴퓨터공학)</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/certificate.svg" alt="자격증" draggable="false">
+                <div class="about-text">
+                    <span class="title">자격증</span>
+                    <span class="subtitle">정보처리기사 · SQLD</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/trophy.svg" alt="수상" draggable="false">
+                <div class="about-text">
+                    <span class="title">수상</span>
+                    <span class="subtitle">2026 Y.A.B 해커톤 장려상</span>
+                </div>
+            </div>
+            <div class="field">
+                <img class="about-image" src="/assets/images/github-icon.svg" alt="GitHub" draggable="false">
+                <div class="about-text">
+                    <span class="title">GitHub</span>
+                    <a class="subtitle" href="https://github.com/gyumin123" target="_blank">github.com/gyumin123</a>
                 </div>
             </div>
         </div>
@@ -183,7 +203,9 @@
                     <li class="item" style="background-color:#013243;color:#ffffff">NumPy</li>
                     <li class="item" style="background-color:#150458;color:#ffffff">Pandas</li>
                     <li class="item" style="background-color:#f7931e;color:#ffffff">scikit-learn</li>
+                    <li class="item" style="background-color:#1b5e20;color:#ffffff">Random Forest</li>
                     <li class="item" style="background-color:#189fdd;color:#ffffff">XGBoost</li>
+                    <li class="item" style="background-color:#5c9e31;color:#ffffff">LightGBM</li>
                     <li class="item" style="background-color:#111f68;color:#ffffff">YOLOv8</li>
                 </ul>
             </div>
@@ -227,7 +249,7 @@
         <div class="box-contents">
             <div class="box bankscope">
                 <span class="title">BankScope</span>
-                <div class="date">2026.02 - 2026.05 ( 6人 팀 프로젝트 / PM)</div>
+                <div class="date">2026.02 - 2026.05 ( 6人 팀 프로젝트 / PM) <span class="org"> 영남대학교 졸업작품</span></div>
                 <div class="project-title">AI 기반 지능형 뱅킹 시스템 및 Mini-ERP</div>
                 <ul class="ul-list">
                     <li>영남대학교 컴퓨터공학과 종합설계 캡스톤, API 설계를 총괄하며, 프론트엔드와 백엔드 간의 병렬 개발을 리딩하는 <strong>프로젝트 매니저(PM)</strong> 역할 수행</li>
@@ -245,7 +267,7 @@
             </div>
             <div class="box Road">
                 <span class="title">Road Pass Order : CORS</span>
-                <div class="date">2026.1.3 ~ 2026.2.9 (3人 프로젝트)</div>
+                <div class="date">2026.1.3 ~ 2026.2.9 (3人 프로젝트) <span class="org"> 코리아 AI아카데미</span></div>
                 <div class="project-title">CORS : connecting style to roadshop</div>
                 <ul class="ul-list">
                     <li><strong>Spring Boot</strong>·<strong>Thymeleaf</strong>·<strong>MyBatis</strong>(MariaDB)로 프로젝트 초기 구조를 세우고, 소규모 로드샵의 온·오프라인 중개 플랫폼을 SSR로 개발</li>
@@ -280,7 +302,7 @@
             </div>
             <div class="box tirecast">
                 <span class="title">TireCast</span>
-                <div class="date">2026.07 (1人 개인 프로젝트)</div>
+                <div class="date">2026.07 (1人 개인 프로젝트) <span class="org"> 영남대 AI부트캠프</span></div>
                 <div class="project-title">AI 타이어 안전 진단 서비스</div>
                 <ul class="ul-list">
                     <li>커스텀 학습한 <strong>YOLOv8</strong>로 타이어 사진에서 마모·크랙·부풀음 등 결함 4종 탐지</li>
@@ -298,8 +320,8 @@
             </div>
             <div class="box lunch">
                 <span class="title">What do I eat FOR LUNCH</span>
-                <div class="date">2025.11.21 - 2025.11.26 (4人 팀 프로젝트)</div>
-                <div class="project-title">점메추 웹사이트</div>
+                <div class="date">2025.11.21 - 2025.11.26 (4人 팀 프로젝트) <span class="org"> 코리아 AI아카데미</span></div>
+                <div class="project-title">점메추 웹사이트 </div>
                 <ul class="ul-list">
                     <li>매일 반복되는 점심 메뉴 고민에서 착안한 점심 메뉴 추천 웹사이트</li>
                     <li><strong>공공데이터 API</strong>와 <strong>카카오지도 API</strong>를 연동해 내 주변 식당·주차장 위치를 지도에서 조회</li>
@@ -379,6 +401,82 @@
             </div>
     </div>
 </section>
+<section id="education">
+    <div class="content">
+        <div class="caption">
+            <button id="section-education">
+                <img src="/assets/images/black-link.webp" alt="사슬" class="title-image" draggable="false">
+            </button>
+            <div class="title">EDUCATION</div>
+        </div>
+        <div class="organizations">
+            <div class="organization">
+                <div class="org-logo">
+                    <div class="logo-wrapper">
+                        <img src="/assets/images/yu_logo.png" alt="영남대학교 로고" draggable="false">
+                    </div>
+                </div>
+                <div class="org-details">
+                    <h4 class="name">영남대학교</h4>
+                    <div class="period">2020.02 - 2027.02 (졸업 예정)</div>
+                    <div class="explain">기계IT대학 컴퓨터학부 컴퓨터공학과</div>
+                    <div class="roles">
+                        <span class="role">컴퓨터공학 전공</span>
+                        <span class="role">졸업작품 PM</span>
+                        <span class="role">AI부트캠프 수료</span>
+                    </div>
+                    <div class="works">
+                        <div class="work">
+                            <h5 class="work-title">2026 AI부트캠프 · A-STEP AI 서비스 중급 수료</h5>
+                            <div class="work-period">2026.06 - 2026.12</div>
+                            <div class="work-description">첨단AI산업인재양성부트캠프사업단 주관, 4학년 우선·성적순으로 선발된 교육생으로 AI 기업이 참여하는 몰입형(계절학기)·교과형 과정 이수</div>
+                        </div>
+                        <div class="work">
+                            <h5 class="work-title">부트캠프 프로젝트 · TireCast</h5>
+                            <div class="work-period">2026.07</div>
+                            <div class="work-description">AI부트캠프 기간 중 1인 개발한 AI 타이어 안전 진단 서비스, YOLOv8 결함 탐지와 실시간 기상 데이터를 교차 분석해 위험도 제공</div>
+                        </div>
+                        <div class="work">
+                            <h5 class="work-title">졸업작품 · BankScope</h5>
+                            <div class="work-period">2026.02 - 2026.05</div>
+                            <div class="work-description">종합설계 캡스톤으로 AI 기반 지능형 뱅킹 시스템 및 Mini-ERP 개발, 6인 팀의 PM으로 API 설계 총괄</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="organization">
+                <div class="org-logo">
+                    <div class="logo-wrapper wide">
+                        <img src="/assets/images/Academy_logo.webp" alt="코리아 AI아카데미 로고" draggable="false">
+                    </div>
+                </div>
+                <div class="org-details">
+                    <h4 class="name">코리아 AI아카데미</h4>
+                    <div class="period">2025.09 - 2026.03 · (구) 코리아아이티(IT)아카데미학원</div>
+                    <div class="explain">(스마트웹&amp;콘텐츠개발) 스마트웹 응용 프로그래밍 개발자 양성 과정A</div>
+                    <div class="roles">
+                        <span class="role">HTML · JavaScript · jQuery</span>
+                        <span class="role">JSP</span>
+                        <span class="role">SQL</span>
+                        <span class="role">Android</span>
+                    </div>
+                    <div class="works">
+                        <div class="work">
+                            <h5 class="work-title">스마트웹 응용 프로그래밍 개발자 양성 과정</h5>
+                            <div class="work-period">2025.09 - 2026.03</div>
+                            <div class="work-description">프론트엔드·백엔드 필수 기술과 SQL 활용을 익히고, 웹 기반 콘텐츠 서비스를 기획·분석·설계·구현·테스트·배포·유지보수하는 전 과정 학습</div>
+                        </div>
+                        <div class="work">
+                            <h5 class="work-title">팀 프로젝트 · Road Pass Order : CORS</h5>
+                            <div class="work-period">2026.01 - 2026.02</div>
+                            <div class="work-description">Spring Boot·Thymeleaf·MyBatis 기반 로드샵 중개 플랫폼, 프로젝트 초기 구조와 회원·인증·주문 이후 처리 담당</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 <!--리드미 모달은 전부 동적으로 생성함 -->
 <div id="imgModal" >
     <div class="modal-content">
@@ -390,7 +488,7 @@
     </div>
 </div>
 <footer style="padding: 3rem 0;background-color: #222;font-size: 1.2rem;color: #f5f5f5;text-align: center; width: 100%;">
-    © 2026. Park Gyu Min. All rights reserved.
+    © 2027. Park Gyu Min. All rights reserved.
 </footer>
 </body>
 </html>
